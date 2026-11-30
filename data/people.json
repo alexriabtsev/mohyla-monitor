@@ -94,6 +94,10 @@
     "sergii-koretskyi-02944b58"
    ],
    [
+    "instagram",
+    "sergii.koretskyi"
+   ],
+   [
     "x",
     "KoretskyiUA"
    ],
@@ -104,10 +108,6 @@
    [
     "telegram",
     "Koretskyi_official"
-   ],
-   [
-    "instagram",
-    "sergii.koretskyi"
    ]
   ],
   "sources": [
@@ -129,12 +129,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "kateryna.kalytko"
-   ],
-   [
     "instagram",
     "shekure"
+   ],
+   [
+    "facebook",
+    "kateryna.kalytko"
    ]
   ],
   "sources": [
@@ -183,6 +183,10 @@
   ],
   "socials": [
    [
+    "instagram",
+    "mykola.ovcharov"
+   ],
+   [
     "linkedin",
     "mykola-ovcharov-88a4b7150"
    ],
@@ -192,10 +196,6 @@
    ],
    [
     "facebook",
-    "mykola.ovcharov"
-   ],
-   [
-    "instagram",
     "mykola.ovcharov"
    ]
   ],
@@ -247,10 +247,6 @@
   "employers": [],
   "socials": [
    [
-    "telegram",
-    "Pravda_Gerashchenko"
-   ],
-   [
     "x",
     "Gerashchenko_en"
    ],
@@ -261,6 +257,10 @@
    [
     "facebook",
     "anton.gerashchenko.7"
+   ],
+   [
+    "telegram",
+    "Pravda_Gerashchenko"
    ]
   ],
   "sources": [
@@ -654,6 +654,43 @@
   "prominence": 0.604471635932257
  },
  {
+  "id": "wd:Q118131641",
+  "name_uk": "Тетяна Бережна",
+  "name_en": "Tetyana Berezhna",
+  "aliases": [
+   "Бережна Тетяна Василівна",
+   "Бережна Тетяна",
+   "Тетяна Василівна Бережна"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "українська політикиня, заступниця Міністра культури і стратегічних комунікацій України",
+  "employers": [],
+  "socials": [
+   [
+    "linkedin",
+    "tetyana-berezhna-6776922a"
+   ],
+   [
+    "instagram",
+    "tetyana__b"
+   ],
+   [
+    "x",
+    "TetyanaBerezhna"
+   ],
+   [
+    "facebook",
+    "berezhna.tetyana"
+   ]
+  ],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q118131641"
+  ],
+  "prominence": 0.604471635932257
+ },
+ {
   "id": "wd:Q12079200",
   "name_uk": "Артем Чапай",
   "name_en": "Artem Chapeye",
@@ -701,43 +738,6 @@
   "sources": [
    "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B5%D1%80%D0%B0%D0%BA_%D0%9E%D1%81%D1%82%D0%B0%D0%BF_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
    "https://www.wikidata.org/wiki/Q12152002"
-  ],
-  "prominence": 0.5833054849228712
- },
- {
-  "id": "wd:Q118131641",
-  "name_uk": "Тетяна Бережна",
-  "name_en": "Tetyana Berezhna",
-  "aliases": [
-   "Бережна Тетяна Василівна",
-   "Бережна Тетяна",
-   "Тетяна Василівна Бережна"
-  ],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "українська політикиня, заступниця Міністра культури і стратегічних комунікацій України",
-  "employers": [],
-  "socials": [
-   [
-    "linkedin",
-    "tetyana-berezhna-6776922a"
-   ],
-   [
-    "x",
-    "TetyanaBerezhna"
-   ],
-   [
-    "facebook",
-    "berezhna.tetyana"
-   ],
-   [
-    "instagram",
-    "tetyana__b"
-   ]
-  ],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q118131641"
   ],
   "prominence": 0.5833054849228712
  },
@@ -1168,12 +1168,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "myroslav.laiuk"
-   ],
-   [
     "instagram",
     "myroslavlaiuk"
+   ],
+   [
+    "facebook",
+    "myroslav.laiuk"
    ]
   ],
   "sources": [
@@ -1472,11 +1472,11 @@
   ],
   "socials": [
    [
-    "facebook",
+    "instagram",
     "yuliya.mykytenko"
    ],
    [
-    "instagram",
+    "facebook",
     "yuliya.mykytenko"
    ]
   ],
@@ -1595,16 +1595,16 @@
     "kateryna-chernohorenko"
    ],
    [
+    "instagram",
+    "kate_chernohorenko"
+   ],
+   [
     "x",
     "k_chernohorenko"
    ],
    [
     "facebook",
     "katheryn.chernohorenko"
-   ],
-   [
-    "instagram",
-    "kate_chernohorenko"
    ]
   ],
   "sources": [
@@ -1750,12 +1750,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "klichuk.roman"
-   ],
-   [
     "instagram",
     "romanklichuk"
+   ],
+   [
+    "facebook",
+    "klichuk.roman"
    ]
   ],
   "sources": [
@@ -1779,12 +1779,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "Tetiana.Ostrikova"
-   ],
-   [
     "instagram",
     "tetianaostrikova"
+   ],
+   [
+    "facebook",
+    "Tetiana.Ostrikova"
    ]
   ],
   "sources": [
@@ -2080,6 +2080,25 @@
   "socials": [],
   "sources": [
    "https://www.wikidata.org/wiki/Q4427504"
+  ],
+  "prominence": 0.3915074910131681
+ },
+ {
+  "id": "wd:Q12101605",
+  "name_uk": "Митрофан Довгалевський",
+  "name_en": "",
+  "aliases": [],
+  "roles": [
+   "staff"
+  ],
+  "description": "",
+  "employers": [
+   "Q3496636"
+  ],
+  "socials": [],
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D1%84%D0%B0%D0%BD_%D0%94%D0%BE%D0%B2%D0%B3%D0%B0%D0%BB%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9",
+   "https://www.wikidata.org/wiki/Q12101605"
   ],
   "prominence": 0.3915074910131681
  },
@@ -2580,6 +2599,10 @@
     "anna-zamazeeva-13922010"
    ],
    [
+    "instagram",
+    "anna.zamazeeva"
+   ],
+   [
     "x",
     "AnnaZamazeeva"
    ],
@@ -2594,10 +2617,6 @@
    [
     "telegram",
     "mykolaivskaoblrada"
-   ],
-   [
-    "instagram",
-    "anna.zamazeeva"
    ]
   ],
   "sources": [
@@ -2722,25 +2741,6 @@
   "socials": [],
   "sources": [
    "https://www.wikidata.org/wiki/Q12130451"
-  ],
-  "prominence": 0.3372261973790022
- },
- {
-  "id": "wd:Q12101605",
-  "name_uk": "Митрофан Довгалевський",
-  "name_en": "",
-  "aliases": [],
-  "roles": [
-   "staff"
-  ],
-  "description": "",
-  "employers": [
-   "Q3496636"
-  ],
-  "socials": [],
-  "sources": [
-   "https://uk.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D1%84%D0%B0%D0%BD_%D0%94%D0%BE%D0%B2%D0%B3%D0%B0%D0%BB%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9",
-   "https://www.wikidata.org/wiki/Q12101605"
   ],
   "prominence": 0.3372261973790022
  },
@@ -2896,14 +2896,14 @@
   ],
   "description": "",
   "employers": [
-   "Q1133013",
-   "Q2714836",
-   "Q4314802",
    "Q7164",
    "Q122880",
    "Q131252",
    "Q168751",
-   "Q223429"
+   "Q223429",
+   "Q1133013",
+   "Q2714836",
+   "Q4314802"
   ],
   "socials": [],
   "sources": [
@@ -3282,15 +3282,15 @@
   ],
   "socials": [
    [
+    "instagram",
+    "liubov.halan"
+   ],
+   [
     "x",
     "halanykha"
    ],
    [
     "facebook",
-    "liubov.halan"
-   ],
-   [
-    "instagram",
     "liubov.halan"
    ]
   ],
@@ -3610,16 +3610,16 @@
   "employers": [],
   "socials": [
    [
-    "telegram",
-    "trickynicki"
-   ],
-   [
     "instagram",
     "tricky_nicki_official"
    ],
    [
     "facebook",
     "thetrickynicki"
+   ],
+   [
+    "telegram",
+    "trickynicki"
    ]
   ],
   "sources": [
@@ -3716,12 +3716,12 @@
     "alyona-mysko"
    ],
    [
-    "facebook",
-    "alyona.mysko"
-   ],
-   [
     "instagram",
     "alyona_mysko"
+   ],
+   [
+    "facebook",
+    "alyona.mysko"
    ]
   ],
   "sources": [
@@ -4074,12 +4074,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "dmitry.sukhanov"
-   ],
-   [
     "instagram",
     "sukhanov_dima"
+   ],
+   [
+    "facebook",
+    "dmitry.sukhanov"
    ]
   ],
   "sources": [
@@ -4270,12 +4270,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "maryana.bodnar.3"
-   ],
-   [
     "instagram",
     "bodnar_maryana"
+   ],
+   [
+    "facebook",
+    "maryana.bodnar.3"
    ]
   ],
   "sources": [
@@ -6056,12 +6056,12 @@
   "employers": [],
   "socials": [
    [
-    "x",
-    "MartinaBoguslavets"
-   ],
-   [
     "instagram",
     "martina.boguslavets"
+   ],
+   [
+    "x",
+    "MartinaBoguslavets"
    ]
   ],
   "sources": [
