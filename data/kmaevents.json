@@ -1,42 +1,6 @@
 {
-  "fetched": "2026-12-04T04:01:02.671025+00:00",
+  "fetched": "2026-12-05T04:01:08.058004+00:00",
   "items": [
-    {
-      "id": "9ad0cbba-089a-48ea-a1b1-a1dc20b7da02",
-      "title": "Відкрита зустріч з Ярославом Железняком: ШІ у роботі влади",
-      "kind": "talk",
-      "starts": "2026-12-04T14:00:00+00:00",
-      "ends": null,
-      "club": "Асоціація Студентів-політологів",
-      "location": "Буде надіслано на пошту після реєстрації",
-      "description": "Лекція та Q&A з народним депутатом Ярославом Железняком про впровадження штучного інтелекту в роботу державних установ, парламенту та міністерств. Організовано у співпраці з АСП, NMUN КМА та Fido. Обов'язкова попередня реєстрація.",
-      "url": "https://www.instagram.com/p/DgVLEtGu1L5/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D0%B0+%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87+%D0%B7+%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BE%D0%BC+%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D0%BA%D0%BE%D0%BC%3A+%D0%A8%D0%86+%D1%83+%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%96+%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8&dates=20261204T140000Z%2F20261204T150000Z&details=%D0%9B%D0%B5%D0%BA%D1%86%D1%96%D1%8F+%D1%82%D0%B0+Q%26A+%D0%B7+%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B8%D0%BC+%D0%B4%D0%B5%D0%BF%D1%83%D1%82%D0%B0%D1%82%D0%BE%D0%BC+%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BE%D0%BC+%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D0%BA%D0%BE%D0%BC+%D0%BF%D1%80%D0%BE+%D0%B2%D0%BF%D1%80%D0%BE%D0%B2%D0%B0%D0%B4%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F+%D1%88%D1%82%D1%83%D1%87%D0%BD%D0%BE%D0%B3%D0%BE+%D1%96%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%83+%D0%B2+%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%83+%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B8%D1%85+%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%2C+%D0%BF%D0%B0%D1%80%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D1%83+%D1%82%D0%B0+%D0%BC%D1%96%D0%BD%D1%96%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2.+%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE+%D1%83+%D1%81%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%B0%D1%86%D1%96+%D0%B7+%D0%90%D0%A1%D0%9F%2C+NMUN+%D0%9A%D0%9C%D0%90+%D1%82%D0%B0+Fido.+%D0%9E%D0%B1%D0%BE%D0%B2%27%D1%8F%D0%B7%D0%BA%D0%BE%D0%B2%D0%B0+%D0%BF%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%8F+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F.&location=%D0%91%D1%83%D0%B4%D0%B5+%D0%BD%D0%B0%D0%B4%D1%96%D1%81%D0%BB%D0%B0%D0%BD%D0%BE+%D0%BD%D0%B0+%D0%BF%D0%BE%D1%88%D1%82%D1%83+%D0%BF%D1%96%D1%81%D0%BB%D1%8F+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97"
-    },
-    {
-      "id": "b06030dc-61d0-478a-80b2-c876bcf8bb31",
-      "title": "Stand-up: Генератор сміху у Shoom bar",
-      "kind": "performance",
-      "starts": "2026-12-04T16:00:00+00:00",
-      "ends": null,
-      "club": "Підмогильний",
-      "location": "Shoom bar, Терещенківська 19",
-      "description": "Stand-up захід переїжджає в Shoom bar. Вхід тільки за реєстрацією в шапці профілю, місця обмежені.",
-      "url": "https://www.instagram.com/p/DgZxGtwiCx2/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Stand-up%3A+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D1%81%D0%BC%D1%96%D1%85%D1%83+%D1%83+Shoom+bar&dates=20261204T160000Z%2F20261204T170000Z&details=Stand-up+%D0%B7%D0%B0%D1%85%D1%96%D0%B4+%D0%BF%D0%B5%D1%80%D0%B5%D1%97%D0%B6%D0%B4%D0%B6%D0%B0%D1%94+%D0%B2+Shoom+bar.+%D0%92%D1%85%D1%96%D0%B4+%D1%82%D1%96%D0%BB%D1%8C%D0%BA%D0%B8+%D0%B7%D0%B0+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%94%D1%8E+%D0%B2+%D1%88%D0%B0%D0%BF%D1%86%D1%96+%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E%2C+%D0%BC%D1%96%D1%81%D1%86%D1%8F+%D0%BE%D0%B1%D0%BC%D0%B5%D0%B6%D0%B5%D0%BD%D1%96.&location=Shoom+bar%2C+%D0%A2%D0%B5%D1%80%D0%B5%D1%89%D0%B5%D0%BD%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+19"
-    },
-    {
-      "id": "846a7653-b06a-4148-863b-4ad1f04809dc",
-      "title": "Стендап «Генератор сміху»",
-      "kind": "performance",
-      "starts": "2026-12-04T16:00:00+00:00",
-      "ends": null,
-      "club": "Підмогильний",
-      "location": "ПідWall",
-      "description": "Новий стендап від Підмогильного — жарти про злободенне.",
-      "url": "https://www.instagram.com/p/DgE-G3ooBgo/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%A1%D1%82%D0%B5%D0%BD%D0%B4%D0%B0%D0%BF+%C2%AB%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80+%D1%81%D0%BC%D1%96%D1%85%D1%83%C2%BB&dates=20261204T160000Z%2F20261204T170000Z&details=%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9+%D1%81%D1%82%D0%B5%D0%BD%D0%B4%D0%B0%D0%BF+%D0%B2%D1%96%D0%B4+%D0%9F%D1%96%D0%B4%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE+%E2%80%94+%D0%B6%D0%B0%D1%80%D1%82%D0%B8+%D0%BF%D1%80%D0%BE+%D0%B7%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B5%D0%BD%D0%BD%D0%B5.&location=%D0%9F%D1%96%D0%B4Wall"
-    },
     {
       "id": "417f5f7a-30c9-43a1-829a-4baa2cf2d6a4",
       "title": "Міжпартійний гамбіт: дебати-симуляція парламенту",
@@ -180,6 +144,30 @@
       "description": "Різдвяна зустріч могилянської спільноти: традиційний вертеп від Спудейського Братства, різдвяна оповідь від запрошеного гостя-випускника, спільне співання колядок, традиційні частування. Вартість участі: до 30.11 - 600₴, до 16.12 - 700₴, у день події - 800₴.",
       "url": "https://www.instagram.com/p/DgKaiuoIQdH/",
       "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D0%BF&dates=20261217T170000Z%2F20261217T180000Z&details=%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0+%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87+%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97+%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%BE%D1%82%D0%B8%3A+%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D1%96%D0%B9%D0%BD%D0%B8%D0%B9+%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D0%BF+%D0%B2%D1%96%D0%B4+%D0%A1%D0%BF%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%2C+%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0+%D0%BE%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D1%8C+%D0%B2%D1%96%D0%B4+%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B3%D0%BE%D1%81%D1%82%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%B8%D0%BA%D0%B0%2C+%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5+%D1%81%D0%BF%D1%96%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F+%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BE%D0%BA%2C+%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D1%96%D0%B9%D0%BD%D1%96+%D1%87%D0%B0%D1%81%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F.+%D0%92%D0%B0%D1%80%D1%82%D1%96%D1%81%D1%82%D1%8C+%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%96%3A+%D0%B4%D0%BE+30.11+-+600%E2%82%B4%2C+%D0%B4%D0%BE+16.12+-+700%E2%82%B4%2C+%D1%83+%D0%B4%D0%B5%D0%BD%D1%8C+%D0%BF%D0%BE%D0%B4%D1%96%D1%97+-+800%E2%82%B4.&location=%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D1%87%D0%BD%D0%B5+%D1%83%D0%BA%D1%80%D0%B8%D1%82%D1%82%D1%8F+%D0%BD%D0%B0+%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%96"
+    },
+    {
+      "id": "c3363cdf-46aa-497a-9858-f9a12d2a2dc2",
+      "title": "Всекобольдська Генеральна Асамблея",
+      "kind": "meeting",
+      "starts": "2026-12-18T11:00:00+00:00",
+      "ends": "2026-12-18T14:00:00+00:00",
+      "club": "Гік-Клуб \"Кобольдичі\"",
+      "location": "7 корпус НаУКМА, фоє 3 поверху",
+      "description": "Зустріч кобольдів, ґоблінсів, гобітсів, людей, ельфів та інших істот — обговорення організації, настільні ігри та частування.",
+      "url": "https://www.instagram.com/p/DgcuPhdhgdC/",
+      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D1%81%D0%B5%D0%BA%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C%D0%B4%D1%81%D1%8C%D0%BA%D0%B0+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0+%D0%90%D1%81%D0%B0%D0%BC%D0%B1%D0%BB%D0%B5%D1%8F&dates=20261218T110000Z%2F20261218T140000Z&details=%D0%97%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87+%D0%BA%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C%D0%B4%D1%96%D0%B2%2C+%D2%91%D0%BE%D0%B1%D0%BB%D1%96%D0%BD%D1%81%D1%96%D0%B2%2C+%D0%B3%D0%BE%D0%B1%D1%96%D1%82%D1%81%D1%96%D0%B2%2C+%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9%2C+%D0%B5%D0%BB%D1%8C%D1%84%D1%96%D0%B2+%D1%82%D0%B0+%D1%96%D0%BD%D1%88%D0%B8%D1%85+%D1%96%D1%81%D1%82%D0%BE%D1%82+%E2%80%94+%D0%BE%D0%B1%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F+%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%97%2C+%D0%BD%D0%B0%D1%81%D1%82%D1%96%D0%BB%D1%8C%D0%BD%D1%96+%D1%96%D0%B3%D1%80%D0%B8+%D1%82%D0%B0+%D1%87%D0%B0%D1%81%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F.&location=7+%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81+%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90%2C+%D1%84%D0%BE%D1%94+3+%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D1%83"
+    },
+    {
+      "id": "4365448e-e810-41de-8506-42e01447d979",
+      "title": "Вечір колядок: Різдво крізь століття",
+      "kind": "performance",
+      "starts": "2026-12-18T16:00:00+00:00",
+      "ends": null,
+      "club": "Хор MOMENT",
+      "location": "вул. Іллінська, 9, Культурно-мистецький центр НаУКМА, Зала для йоги №6, Київ",
+      "description": "Щорічний різдвяний виступ хору MOMÉNT: українські колядки та щедрівки, а також твори світових композиторів, натхненні Різдвом. Вхід вільний.",
+      "url": "https://www.instagram.com/p/Dgii9gdMVgn/",
+      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B5%D1%87%D1%96%D1%80+%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BE%D0%BA%3A+%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D0%BE+%D0%BA%D1%80%D1%96%D0%B7%D1%8C+%D1%81%D1%82%D0%BE%D0%BB%D1%96%D1%82%D1%82%D1%8F&dates=20261218T160000Z%2F20261218T170000Z&details=%D0%A9%D0%BE%D1%80%D1%96%D1%87%D0%BD%D0%B8%D0%B9+%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9+%D0%B2%D0%B8%D1%81%D1%82%D1%83%D0%BF+%D1%85%D0%BE%D1%80%D1%83+MOM%C3%89NT%3A+%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%96+%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BA%D0%B8+%D1%82%D0%B0+%D1%89%D0%B5%D0%B4%D1%80%D1%96%D0%B2%D0%BA%D0%B8%2C+%D0%B0+%D1%82%D0%B0%D0%BA%D0%BE%D0%B6+%D1%82%D0%B2%D0%BE%D1%80%D0%B8+%D1%81%D0%B2%D1%96%D1%82%D0%BE%D0%B2%D0%B8%D1%85+%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D1%96%D0%B2%2C+%D0%BD%D0%B0%D1%82%D1%85%D0%BD%D0%B5%D0%BD%D0%BD%D1%96+%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D0%BE%D0%BC.+%D0%92%D1%85%D1%96%D0%B4+%D0%B2%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9.&location=%D0%B2%D1%83%D0%BB.+%D0%86%D0%BB%D0%BB%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%2C+9%2C+%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D0%BC%D0%B8%D1%81%D1%82%D0%B5%D1%86%D1%8C%D0%BA%D0%B8%D0%B9+%D1%86%D0%B5%D0%BD%D1%82%D1%80+%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90%2C+%D0%97%D0%B0%D0%BB%D0%B0+%D0%B4%D0%BB%D1%8F+%D0%B9%D0%BE%D0%B3%D0%B8+%E2%84%966%2C+%D0%9A%D0%B8%D1%97%D0%B2"
     },
     {
       "id": "9619fba4-9c4e-4dc6-bb07-1c5248b5751f",

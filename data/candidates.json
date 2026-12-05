@@ -11,5 +11,18 @@
    "staff": 1
   },
   "role": "staff"
+ },
+ "роману семку": {
+  "name": "Роману Семку",
+  "count": 1,
+  "evidence": [
+   "https://www.facebook.com/DepartmentOfFinanceNaUKMA/posts/pfbid0tLJ3T9yXxHyDWgVinj1K1yntKNh9sMVGpf7moeUt9kpfS6uGxp5H1bzUEeMagfZ5l"
+  ],
+  "first_seen": "2026-12-03T18:52:40+00:00",
+  "last_seen": "2026-12-03T18:52:40+00:00",
+  "role_votes": {
+   "staff": 1
+  },
+  "role": "staff"
  }
 }
