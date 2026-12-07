@@ -50,16 +50,16 @@
   ],
   "socials": [
    [
-    "facebook",
-    "100092170489440"
+    "instagram",
+    "kyrylo.budanov"
    ],
    [
     "x",
     "Kyrylo_Budanov"
    ],
    [
-    "instagram",
-    "kyrylo.budanov"
+    "facebook",
+    "100092170489440"
    ],
    [
     "telegram",
@@ -90,10 +90,6 @@
   ],
   "socials": [
    [
-    "linkedin",
-    "sergii-koretskyi-02944b58"
-   ],
-   [
     "instagram",
     "sergii.koretskyi"
    ],
@@ -102,12 +98,16 @@
     "KoretskyiUA"
    ],
    [
-    "facebook",
-    "sergii.koretskyi.page"
+    "linkedin",
+    "sergii-koretskyi-02944b58"
    ],
    [
     "telegram",
     "Koretskyi_official"
+   ],
+   [
+    "facebook",
+    "sergii.koretskyi.page"
    ]
   ],
   "sources": [
@@ -666,12 +666,11 @@
    "alumnus"
   ],
   "description": "українська політикиня, заступниця Міністра культури і стратегічних комунікацій України",
-  "employers": [],
+  "employers": [
+   "Q4294829",
+   "Q12087903"
+  ],
   "socials": [
-   [
-    "linkedin",
-    "tetyana-berezhna-6776922a"
-   ],
    [
     "instagram",
     "tetyana__b"
@@ -679,6 +678,10 @@
    [
     "x",
     "TetyanaBerezhna"
+   ],
+   [
+    "linkedin",
+    "tetyana-berezhna-6776922a"
    ],
    [
     "facebook",
@@ -1067,12 +1070,12 @@
   "employers": [],
   "socials": [
    [
-    "x",
-    "Kovaliv_y"
-   ],
-   [
     "instagram",
     "yuliya.kovaliv"
+   ],
+   [
+    "x",
+    "Kovaliv_y"
    ],
    [
     "facebook",
@@ -1265,12 +1268,12 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "Dmytro.Lunin"
-   ],
-   [
     "instagram",
     "dmytro.lunin"
+   ],
+   [
+    "facebook",
+    "Dmytro.Lunin"
    ],
    [
     "telegram",
@@ -1591,16 +1594,16 @@
   "employers": [],
   "socials": [
    [
-    "linkedin",
-    "kateryna-chernohorenko"
-   ],
-   [
     "instagram",
     "kate_chernohorenko"
    ],
    [
     "x",
     "k_chernohorenko"
+   ],
+   [
+    "linkedin",
+    "kateryna-chernohorenko"
    ],
    [
     "facebook",
@@ -2595,10 +2598,6 @@
   "employers": [],
   "socials": [
    [
-    "linkedin",
-    "anna-zamazeeva-13922010"
-   ],
-   [
     "instagram",
     "anna.zamazeeva"
    ],
@@ -2607,16 +2606,20 @@
     "AnnaZamazeeva"
    ],
    [
+    "linkedin",
+    "anna-zamazeeva-13922010"
+   ],
+   [
+    "telegram",
+    "mykolaivskaoblrada"
+   ],
+   [
     "facebook",
     "anna.zamazeeva"
    ],
    [
     "facebook",
     "zamazeeva.official"
-   ],
-   [
-    "telegram",
-    "mykolaivskaoblrada"
    ]
   ],
   "sources": [
@@ -3647,6 +3650,24 @@
   "prominence": 0.1686130986895011
  },
  {
+  "id": "wd:Q138636765",
+  "name_uk": "Євгенія Близнюк",
+  "name_en": "",
+  "aliases": [
+   "Близнюк Євгенія Олександрівна"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "",
+  "employers": [],
+  "socials": [],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q138636765"
+  ],
+  "prominence": 0.1686130986895011
+ },
+ {
   "id": "wd:Q17372355",
   "name_uk": "Ігор Тесленко",
   "name_en": "",
@@ -3712,12 +3733,12 @@
   ],
   "socials": [
    [
-    "linkedin",
-    "alyona-mysko"
-   ],
-   [
     "instagram",
     "alyona_mysko"
+   ],
+   [
+    "linkedin",
+    "alyona-mysko"
    ],
    [
     "facebook",
