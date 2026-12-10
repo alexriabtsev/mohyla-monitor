@@ -2231,6 +2231,15 @@
  ],
  "edges": [
   {
+   "a": "alumni:202aba101be0",
+   "b": "wd:Q12109356",
+   "kind": "comention",
+   "weight": 1.0,
+   "evidence": [
+    "https://ukma.edu.ua/news/kampus-mogilanki-u-viadrini-ukrainska-osvita-na-beregah-oderu"
+   ]
+  },
+  {
    "a": "alumni:703d977d459d",
    "b": "alumni:a1ee24a10dc8",
    "kind": "comention",

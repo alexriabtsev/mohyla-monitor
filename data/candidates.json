@@ -24,5 +24,18 @@
    "staff": 1
   },
   "role": "staff"
+ },
+ "беньямін лагузен": {
+  "name": "Беньямін Лагузен",
+  "count": 1,
+  "evidence": [
+   "https://ukma.edu.ua/news/kampus-mogilanki-u-viadrini-ukrainska-osvita-na-beregah-oderu"
+  ],
+  "first_seen": "2026-12-10T14:51:40+00:00",
+  "last_seen": "2026-12-10T14:51:40+00:00",
+  "role_votes": {
+   "staff": 1
+  },
+  "role": "staff"
  }
 }
