@@ -50,16 +50,16 @@
   ],
   "socials": [
    [
+    "facebook",
+    "100092170489440"
+   ],
+   [
     "instagram",
     "kyrylo.budanov"
    ],
    [
     "x",
     "Kyrylo_Budanov"
-   ],
-   [
-    "facebook",
-    "100092170489440"
    ],
    [
     "telegram",
@@ -90,6 +90,10 @@
   ],
   "socials": [
    [
+    "linkedin",
+    "sergii-koretskyi-02944b58"
+   ],
+   [
     "instagram",
     "sergii.koretskyi"
    ],
@@ -98,22 +102,18 @@
     "KoretskyiUA"
    ],
    [
-    "linkedin",
-    "sergii-koretskyi-02944b58"
+    "facebook",
+    "sergii.koretskyi.page"
    ],
    [
     "telegram",
     "Koretskyi_official"
-   ],
-   [
-    "facebook",
-    "sergii.koretskyi.page"
    ]
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q124101558"
   ],
-  "prominence": 0.8648643035425235
+  "prominence": 0.8717170744855117
  },
  {
   "id": "wd:Q16700680",
@@ -672,16 +672,16 @@
   ],
   "socials": [
    [
+    "linkedin",
+    "tetyana-berezhna-6776922a"
+   ],
+   [
     "instagram",
     "tetyana__b"
    ],
    [
     "x",
     "TetyanaBerezhna"
-   ],
-   [
-    "linkedin",
-    "tetyana-berezhna-6776922a"
    ],
    [
     "facebook",
@@ -1070,12 +1070,12 @@
   "employers": [],
   "socials": [
    [
-    "instagram",
-    "yuliya.kovaliv"
-   ],
-   [
     "x",
     "Kovaliv_y"
+   ],
+   [
+    "instagram",
+    "yuliya.kovaliv"
    ],
    [
     "facebook",
@@ -1268,12 +1268,12 @@
   "employers": [],
   "socials": [
    [
-    "instagram",
-    "dmytro.lunin"
-   ],
-   [
     "facebook",
     "Dmytro.Lunin"
+   ],
+   [
+    "instagram",
+    "dmytro.lunin"
    ],
    [
     "telegram",
@@ -1389,6 +1389,49 @@
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q65938549"
+  ],
+  "prominence": 0.47335681252935546
+ },
+ {
+  "id": "wd:Q81826",
+  "name_uk": "Олексій Толочко",
+  "name_en": "Oleksiy Tolochko",
+  "aliases": [
+   "Толочко Олексій Петрович",
+   "Толо́чко Олексі́й Петро́вич"
+  ],
+  "roles": [
+   "staff"
+  ],
+  "description": "український історик-медієвіст",
+  "employers": [
+   "Q958769",
+   "Q1133013",
+   "Q1988082"
+  ],
+  "socials": [],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q81826"
+  ],
+  "prominence": 0.47335681252935546
+ },
+ {
+  "id": "wd:Q64410361",
+  "name_uk": "Олена Семеняка",
+  "name_en": "Olena Semenyaka",
+  "aliases": [],
+  "roles": [
+   "staff",
+   "alumnus"
+  ],
+  "description": "",
+  "employers": [
+   "Q13164",
+   "Q1133013"
+  ],
+  "socials": [],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q64410361"
   ],
   "prominence": 0.47335681252935546
  },
@@ -1594,16 +1637,16 @@
   "employers": [],
   "socials": [
    [
+    "linkedin",
+    "kateryna-chernohorenko"
+   ],
+   [
     "instagram",
     "kate_chernohorenko"
    ],
    [
     "x",
     "k_chernohorenko"
-   ],
-   [
-    "linkedin",
-    "kateryna-chernohorenko"
    ],
    [
     "facebook",
@@ -1678,29 +1721,6 @@
   "prominence": 0.43585853724275586
  },
  {
-  "id": "wd:Q81826",
-  "name_uk": "Олексій Толочко",
-  "name_en": "Oleksiy Tolochko",
-  "aliases": [
-   "Толочко Олексій Петрович",
-   "Толо́чко Олексі́й Петро́вич"
-  ],
-  "roles": [
-   "staff"
-  ],
-  "description": "український історик-медієвіст",
-  "employers": [
-   "Q958769",
-   "Q1133013",
-   "Q1988082"
-  ],
-  "socials": [],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q81826"
-  ],
-  "prominence": 0.43585853724275586
- },
- {
   "id": "wd:Q69815905",
   "name_uk": "Олена Мошенець",
   "name_en": "Olena Moshenets",
@@ -1716,26 +1736,6 @@
   "sources": [
    "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%88%D0%B5%D0%BD%D0%B5%D1%86%D1%8C_%D0%9E%D0%BB%D0%B5%D0%BD%D0%B0_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%96%D0%B2%D0%BD%D0%B0",
    "https://www.wikidata.org/wiki/Q69815905"
-  ],
-  "prominence": 0.43585853724275586
- },
- {
-  "id": "wd:Q64410361",
-  "name_uk": "Олена Семеняка",
-  "name_en": "Olena Semenyaka",
-  "aliases": [],
-  "roles": [
-   "staff",
-   "alumnus"
-  ],
-  "description": "",
-  "employers": [
-   "Q13164",
-   "Q1133013"
-  ],
-  "socials": [],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q64410361"
   ],
   "prominence": 0.43585853724275586
  },
@@ -2174,6 +2174,24 @@
   "prominence": 0.3915074910131681
  },
  {
+  "id": "wd:Q28702168",
+  "name_uk": "Павло Грицак",
+  "name_en": "Pavlo Hrytsak",
+  "aliases": [
+   "Грицак Павло Ількович"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "",
+  "employers": [],
+  "socials": [],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q28702168"
+  ],
+  "prominence": 0.3915074910131681
+ },
+ {
   "id": "wd:Q12137283",
   "name_uk": "Ростислав Павленко",
   "name_en": "Rostyslav Pavlenko",
@@ -2598,6 +2616,10 @@
   "employers": [],
   "socials": [
    [
+    "linkedin",
+    "anna-zamazeeva-13922010"
+   ],
+   [
     "instagram",
     "anna.zamazeeva"
    ],
@@ -2606,20 +2628,16 @@
     "AnnaZamazeeva"
    ],
    [
-    "linkedin",
-    "anna-zamazeeva-13922010"
-   ],
-   [
-    "telegram",
-    "mykolaivskaoblrada"
-   ],
-   [
     "facebook",
     "anna.zamazeeva"
    ],
    [
     "facebook",
     "zamazeeva.official"
+   ],
+   [
+    "telegram",
+    "mykolaivskaoblrada"
    ]
   ],
   "sources": [
@@ -2748,6 +2766,39 @@
   "prominence": 0.3372261973790022
  },
  {
+  "id": "wd:Q135615535",
+  "name_uk": "Любов Галан",
+  "name_en": "Liubov Halan",
+  "aliases": [],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "українська правозахисниця",
+  "employers": [
+   "Q6450969",
+   "Q33083028",
+   "Q114452906"
+  ],
+  "socials": [
+   [
+    "instagram",
+    "liubov.halan"
+   ],
+   [
+    "x",
+    "halanykha"
+   ],
+   [
+    "facebook",
+    "liubov.halan"
+   ]
+  ],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q135615535"
+  ],
+  "prominence": 0.3372261973790022
+ },
+ {
   "id": "wd:Q111436856",
   "name_uk": "Міріам Драгіна",
   "name_en": "Miriam Dragina",
@@ -2847,24 +2898,6 @@
   "socials": [],
   "sources": [
    "https://www.wikidata.org/wiki/Q12135685"
-  ],
-  "prominence": 0.3372261973790022
- },
- {
-  "id": "wd:Q28702168",
-  "name_uk": "Павло Грицак",
-  "name_en": "Pavlo Hrytsak",
-  "aliases": [
-   "Грицак Павло Ількович"
-  ],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "",
-  "employers": [],
-  "socials": [],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q28702168"
   ],
   "prominence": 0.3372261973790022
  },
@@ -3205,6 +3238,25 @@
   "prominence": 0.2672454385532547
  },
  {
+  "id": "wd:Q98115195",
+  "name_uk": "Евеліна Кравченко",
+  "name_en": "Evelina Antonovna Kravchenko",
+  "aliases": [
+   "Кравченко Евеліна Антонівна"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "",
+  "employers": [],
+  "socials": [],
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%95%D0%B2%D0%B5%D0%BB%D1%96%D0%BD%D0%B0_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D1%96%D0%B2%D0%BD%D0%B0",
+   "https://www.wikidata.org/wiki/Q98115195"
+  ],
+  "prominence": 0.2672454385532547
+ },
+ {
   "id": "wd:Q124721263",
   "name_uk": "Едуард Ахрамович",
   "name_en": "Eduard Akhramovych",
@@ -3266,39 +3318,6 @@
   "socials": [],
   "sources": [
    "https://www.wikidata.org/wiki/Q4185404"
-  ],
-  "prominence": 0.2672454385532547
- },
- {
-  "id": "wd:Q135615535",
-  "name_uk": "Любов Галан",
-  "name_en": "Liubov Halan",
-  "aliases": [],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "українська правозахисниця",
-  "employers": [
-   "Q6450969",
-   "Q33083028",
-   "Q114452906"
-  ],
-  "socials": [
-   [
-    "instagram",
-    "liubov.halan"
-   ],
-   [
-    "x",
-    "halanykha"
-   ],
-   [
-    "facebook",
-    "liubov.halan"
-   ]
-  ],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q135615535"
   ],
   "prominence": 0.2672454385532547
  },
@@ -3538,7 +3557,7 @@
  {
   "id": "wd:Q65198928",
   "name_uk": "Юлія Безвершенко",
-  "name_en": "",
+  "name_en": "Yulia Bezvershenko",
   "aliases": [
    "Безвершенко Юлія Василівна"
   ],
@@ -3557,6 +3576,29 @@
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q65198928"
+  ],
+  "prominence": 0.2672454385532547
+ },
+ {
+  "id": "wd:Q55107578",
+  "name_uk": "Юлія Тичківська",
+  "name_en": "Julia Tytschkiwska",
+  "aliases": [
+   "Тичківська Юлія Богданівна"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "",
+  "employers": [
+   "Q457528",
+   "Q6450969",
+   "Q22369348",
+   "Q111382612"
+  ],
+  "socials": [],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q55107578"
   ],
   "prominence": 0.2672454385532547
  },
@@ -3733,12 +3775,12 @@
   ],
   "socials": [
    [
-    "instagram",
-    "alyona_mysko"
-   ],
-   [
     "linkedin",
     "alyona-mysko"
+   ],
+   [
+    "instagram",
+    "alyona_mysko"
    ],
    [
     "facebook",
@@ -4105,25 +4147,6 @@
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q135953340"
-  ],
-  "prominence": 0.1686130986895011
- },
- {
-  "id": "wd:Q98115195",
-  "name_uk": "Евеліна Кравченко",
-  "name_en": "Evelina Antonovna Kravchenko",
-  "aliases": [
-   "Кравченко Евеліна Антонівна"
-  ],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "",
-  "employers": [],
-  "socials": [],
-  "sources": [
-   "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%95%D0%B2%D0%B5%D0%BB%D1%96%D0%BD%D0%B0_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D1%96%D0%B2%D0%BD%D0%B0",
-   "https://www.wikidata.org/wiki/Q98115195"
   ],
   "prominence": 0.1686130986895011
  },
@@ -5067,29 +5090,6 @@
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q28703463"
-  ],
-  "prominence": 0.1686130986895011
- },
- {
-  "id": "wd:Q55107578",
-  "name_uk": "Юлія Тичківська",
-  "name_en": "Julia Tytschkiwska",
-  "aliases": [
-   "Тичківська Юлія Богданівна"
-  ],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "",
-  "employers": [
-   "Q457528",
-   "Q6450969",
-   "Q22369348",
-   "Q111382612"
-  ],
-  "socials": [],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q55107578"
   ],
   "prominence": 0.1686130986895011
  },

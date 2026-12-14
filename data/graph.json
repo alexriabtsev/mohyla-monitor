@@ -22,7 +22,7 @@
    "roles": [
     "alumnus@kmbs"
    ],
-   "prominence": 0.8648643035425235
+   "prominence": 0.8717170744855117
   },
   {
    "id": "wd:Q16700680",
@@ -412,6 +412,23 @@
    "prominence": 0.47335681252935546
   },
   {
+   "id": "wd:Q81826",
+   "name_uk": "Олексій Толочко",
+   "roles": [
+    "staff"
+   ],
+   "prominence": 0.47335681252935546
+  },
+  {
+   "id": "wd:Q64410361",
+   "name_uk": "Олена Семеняка",
+   "roles": [
+    "staff",
+    "alumnus"
+   ],
+   "prominence": 0.47335681252935546
+  },
+  {
    "id": "wd:Q16710465",
    "name_uk": "Олеся Островська-Люта",
    "roles": [
@@ -509,26 +526,9 @@
    "prominence": 0.43585853724275586
   },
   {
-   "id": "wd:Q81826",
-   "name_uk": "Олексій Толочко",
-   "roles": [
-    "staff"
-   ],
-   "prominence": 0.43585853724275586
-  },
-  {
    "id": "wd:Q69815905",
    "name_uk": "Олена Мошенець",
    "roles": [
-    "alumnus"
-   ],
-   "prominence": 0.43585853724275586
-  },
-  {
-   "id": "wd:Q64410361",
-   "name_uk": "Олена Семеняка",
-   "roles": [
-    "staff",
     "alumnus"
    ],
    "prominence": 0.43585853724275586
@@ -681,6 +681,14 @@
   {
    "id": "wd:Q24044761",
    "name_uk": "Олена Максименко",
+   "roles": [
+    "alumnus"
+   ],
+   "prominence": 0.3915074910131681
+  },
+  {
+   "id": "wd:Q28702168",
+   "name_uk": "Павло Грицак",
    "roles": [
     "alumnus"
    ],
@@ -888,6 +896,14 @@
    "prominence": 0.3372261973790022
   },
   {
+   "id": "wd:Q135615535",
+   "name_uk": "Любов Галан",
+   "roles": [
+    "alumnus"
+   ],
+   "prominence": 0.3372261973790022
+  },
+  {
    "id": "wd:Q111436856",
    "name_uk": "Міріам Драгіна",
    "roles": [
@@ -922,14 +938,6 @@
   {
    "id": "wd:Q12135685",
    "name_uk": "Олена Гусейнова",
-   "roles": [
-    "alumnus"
-   ],
-   "prominence": 0.3372261973790022
-  },
-  {
-   "id": "wd:Q28702168",
-   "name_uk": "Павло Грицак",
    "roles": [
     "alumnus"
    ],
@@ -1065,6 +1073,14 @@
    "prominence": 0.2672454385532547
   },
   {
+   "id": "wd:Q98115195",
+   "name_uk": "Евеліна Кравченко",
+   "roles": [
+    "alumnus"
+   ],
+   "prominence": 0.2672454385532547
+  },
+  {
    "id": "wd:Q124721263",
    "name_uk": "Едуард Ахрамович",
    "roles": [
@@ -1085,14 +1101,6 @@
    "name_uk": "Леонід Залізняк",
    "roles": [
     "staff"
-   ],
-   "prominence": 0.2672454385532547
-  },
-  {
-   "id": "wd:Q135615535",
-   "name_uk": "Любов Галан",
-   "roles": [
-    "alumnus"
    ],
    "prominence": 0.2672454385532547
   },
@@ -1188,6 +1196,14 @@
   {
    "id": "wd:Q65198928",
    "name_uk": "Юлія Безвершенко",
+   "roles": [
+    "alumnus"
+   ],
+   "prominence": 0.2672454385532547
+  },
+  {
+   "id": "wd:Q55107578",
+   "name_uk": "Юлія Тичківська",
    "roles": [
     "alumnus"
    ],
@@ -1404,14 +1420,6 @@
   {
    "id": "wd:Q135953340",
    "name_uk": "Дмитро Суханов",
-   "roles": [
-    "alumnus"
-   ],
-   "prominence": 0.1686130986895011
-  },
-  {
-   "id": "wd:Q98115195",
-   "name_uk": "Евеліна Кравченко",
    "roles": [
     "alumnus"
    ],
@@ -1781,14 +1789,6 @@
   {
    "id": "wd:Q28703463",
    "name_uk": "Юлія Сінькевич",
-   "roles": [
-    "alumnus"
-   ],
-   "prominence": 0.1686130986895011
-  },
-  {
-   "id": "wd:Q55107578",
-   "name_uk": "Юлія Тичківська",
    "roles": [
     "alumnus"
    ],
@@ -2276,6 +2276,15 @@
    "weight": 1.0,
    "evidence": [
     "https://t.me/Kyrylo_Budanov_Official/962"
+   ]
+  },
+  {
+   "a": "wd:Q118131641",
+   "b": "wd:Q124101558",
+   "kind": "comention",
+   "weight": 1.0,
+   "evidence": [
+    "https://t.me/Koretskyi_official/1470"
    ]
   },
   {
