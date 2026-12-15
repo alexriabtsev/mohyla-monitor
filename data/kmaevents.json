@@ -1,18 +1,6 @@
 {
-  "fetched": "2026-12-14T04:01:06.386503+00:00",
+  "fetched": "2026-12-15T01:43:12.206920+00:00",
   "items": [
-    {
-      "id": "2a1eed96-3c06-48f3-aaf8-5d20ad1e1b4f",
-      "title": "Інженерний хакатон від «Генерал Черешня»",
-      "kind": "registration_deadline",
-      "starts": "2026-12-14T21:59:59+00:00",
-      "ends": null,
-      "club": "Факультет Інформатики НаУКМА",
-      "location": "НаУКМА",
-      "description": "Хакатон для майбутніх інженерів від компанії «Генерал Черешня», що розробляє дрони. Завдання охоплюють напрями hardware, embedded та software. Дедлайн подачі заявок — 14 грудня.",
-      "url": "https://www.instagram.com/p/Dgr-EowsG5l/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+%D0%86%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D0%B8%D0%B9+%D1%85%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD+%D0%B2%D1%96%D0%B4+%C2%AB%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB+%D0%A7%D0%B5%D1%80%D0%B5%D1%88%D0%BD%D1%8F%C2%BB&dates=20261214%2F20261215&details=%D0%A5%D0%B0%D0%BA%D0%B0%D1%82%D0%BE%D0%BD+%D0%B4%D0%BB%D1%8F+%D0%BC%D0%B0%D0%B9%D0%B1%D1%83%D1%82%D0%BD%D1%96%D1%85+%D1%96%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D1%96%D0%B2+%D0%B2%D1%96%D0%B4+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97+%C2%AB%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB+%D0%A7%D0%B5%D1%80%D0%B5%D1%88%D0%BD%D1%8F%C2%BB%2C+%D1%89%D0%BE+%D1%80%D0%BE%D0%B7%D1%80%D0%BE%D0%B1%D0%BB%D1%8F%D1%94+%D0%B4%D1%80%D0%BE%D0%BD%D0%B8.+%D0%97%D0%B0%D0%B2%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F+%D0%BE%D1%85%D0%BE%D0%BF%D0%BB%D1%8E%D1%8E%D1%82%D1%8C+%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D0%B8+hardware%2C+embedded+%D1%82%D0%B0+software.+%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D0%BF%D0%BE%D0%B4%D0%B0%D1%87%D1%96+%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA+%E2%80%94+14+%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F.&location=%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90"
-    },
     {
       "id": "8ea3e25a-0f52-4d6f-b805-56bc98367f82",
       "title": "KMA IL Talks: Марко Мілановіч — Attacks on Dual-Use Objects in the Russian War against Ukraine",
@@ -74,6 +62,18 @@
       "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D0%BF&dates=20261217T170000Z%2F20261217T180000Z&details=%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0+%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87+%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%97+%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%BE%D1%82%D0%B8%3A+%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D1%96%D0%B9%D0%BD%D0%B8%D0%B9+%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D0%BF+%D0%B2%D1%96%D0%B4+%D0%A1%D0%BF%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%2C+%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B0+%D0%BE%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D1%8C+%D0%B2%D1%96%D0%B4+%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE+%D0%B3%D0%BE%D1%81%D1%82%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D0%BD%D0%B8%D0%BA%D0%B0%2C+%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5+%D1%81%D0%BF%D1%96%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F+%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BE%D0%BA%2C+%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D1%96%D0%B9%D0%BD%D1%96+%D1%87%D0%B0%D1%81%D1%82%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F.+%D0%92%D0%B0%D1%80%D1%82%D1%96%D1%81%D1%82%D1%8C+%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%96%3A+%D0%B4%D0%BE+30.11+-+600%E2%82%B4%2C+%D0%B4%D0%BE+16.12+-+700%E2%82%B4%2C+%D1%83+%D0%B4%D0%B5%D0%BD%D1%8C+%D0%BF%D0%BE%D0%B4%D1%96%D1%97+-+800%E2%82%B4.&location=%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D1%87%D0%BD%D0%B5+%D1%83%D0%BA%D1%80%D0%B8%D1%82%D1%82%D1%8F+%D0%BD%D0%B0+%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%96"
     },
     {
+      "id": "76085b6f-bdb2-4a0d-86ae-763a313f856d",
+      "title": "«Огол(ош)ення» — вистава про близькість",
+      "kind": "performance",
+      "starts": "2026-12-17T22:00:00+00:00",
+      "ends": null,
+      "club": "Театральна платформа «Ї»",
+      "location": "",
+      "description": "Вистава про близькість. Квитки за посиланням у шапці профілю.",
+      "url": "https://www.instagram.com/p/Dg43WdEiORo/",
+      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%C2%AB%D0%9E%D0%B3%D0%BE%D0%BB%28%D0%BE%D1%88%29%D0%B5%D0%BD%D0%BD%D1%8F%C2%BB+%E2%80%94+%D0%B2%D0%B8%D1%81%D1%82%D0%B0%D0%B2%D0%B0+%D0%BF%D1%80%D0%BE+%D0%B1%D0%BB%D0%B8%D0%B7%D1%8C%D0%BA%D1%96%D1%81%D1%82%D1%8C&dates=20261217T220000Z%2F20261217T230000Z&details=%D0%92%D0%B8%D1%81%D1%82%D0%B0%D0%B2%D0%B0+%D0%BF%D1%80%D0%BE+%D0%B1%D0%BB%D0%B8%D0%B7%D1%8C%D0%BA%D1%96%D1%81%D1%82%D1%8C.+%D0%9A%D0%B2%D0%B8%D1%82%D0%BA%D0%B8+%D0%B7%D0%B0+%D0%BF%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F%D0%BC+%D1%83+%D1%88%D0%B0%D0%BF%D1%86%D1%96+%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E."
+    },
+    {
       "id": "c3363cdf-46aa-497a-9858-f9a12d2a2dc2",
       "title": "Всекобольдська Генеральна Асамблея",
       "kind": "meeting",
@@ -120,6 +120,18 @@
       "description": "Щорічний різдвяний виступ хору MOMÉNT: українські колядки та щедрівки, а також твори світових композиторів, натхненні Різдвом. Вхід вільний.",
       "url": "https://www.instagram.com/p/Dgii9gdMVgn/",
       "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B5%D1%87%D1%96%D1%80+%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BE%D0%BA%3A+%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D0%BE+%D0%BA%D1%80%D1%96%D0%B7%D1%8C+%D1%81%D1%82%D0%BE%D0%BB%D1%96%D1%82%D1%82%D1%8F&dates=20261218T160000Z%2F20261218T170000Z&details=%D0%A9%D0%BE%D1%80%D1%96%D1%87%D0%BD%D0%B8%D0%B9+%D1%80%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9+%D0%B2%D0%B8%D1%81%D1%82%D1%83%D0%BF+%D1%85%D0%BE%D1%80%D1%83+MOM%C3%89NT%3A+%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D1%96+%D0%BA%D0%BE%D0%BB%D1%8F%D0%B4%D0%BA%D0%B8+%D1%82%D0%B0+%D1%89%D0%B5%D0%B4%D1%80%D1%96%D0%B2%D0%BA%D0%B8%2C+%D0%B0+%D1%82%D0%B0%D0%BA%D0%BE%D0%B6+%D1%82%D0%B2%D0%BE%D1%80%D0%B8+%D1%81%D0%B2%D1%96%D1%82%D0%BE%D0%B2%D0%B8%D1%85+%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D1%96%D0%B2%2C+%D0%BD%D0%B0%D1%82%D1%85%D0%BD%D0%B5%D0%BD%D0%BD%D1%96+%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D0%BE%D0%BC.+%D0%92%D1%85%D1%96%D0%B4+%D0%B2%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9.&location=%D0%B2%D1%83%D0%BB.+%D0%86%D0%BB%D0%BB%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%2C+9%2C+%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D0%BC%D0%B8%D1%81%D1%82%D0%B5%D1%86%D1%8C%D0%BA%D0%B8%D0%B9+%D1%86%D0%B5%D0%BD%D1%82%D1%80+%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90%2C+%D0%97%D0%B0%D0%BB%D0%B0+%D0%B4%D0%BB%D1%8F+%D0%B9%D0%BE%D0%B3%D0%B8+%E2%84%966%2C+%D0%9A%D0%B8%D1%97%D0%B2"
+    },
+    {
+      "id": "5d079e98-d419-45ac-9d39-0a350eec72db",
+      "title": "Вертеп від Спудейського Братства",
+      "kind": "performance",
+      "starts": "2026-12-20T13:00:00+00:00",
+      "ends": null,
+      "club": "Студентське братство НаУКМА",
+      "location": "ПідWall",
+      "description": "Різдвяний Вертеп від Спудейського Братства, виступ для всіх охочих. Free donation, 30% з якого піде на потреби ЗСУ.",
+      "url": "https://www.instagram.com/p/Dg7gGcgoYfr/",
+      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B5%D1%80%D1%82%D0%B5%D0%BF+%D0%B2%D1%96%D0%B4+%D0%A1%D0%BF%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0&dates=20261220T130000Z%2F20261220T140000Z&details=%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9+%D0%92%D0%B5%D1%80%D1%82%D0%B5%D0%BF+%D0%B2%D1%96%D0%B4+%D0%A1%D0%BF%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%2C+%D0%B2%D0%B8%D1%81%D1%82%D1%83%D0%BF+%D0%B4%D0%BB%D1%8F+%D0%B2%D1%81%D1%96%D1%85+%D0%BE%D1%85%D0%BE%D1%87%D0%B8%D1%85.+Free+donation%2C+30%25+%D0%B7+%D1%8F%D0%BA%D0%BE%D0%B3%D0%BE+%D0%BF%D1%96%D0%B4%D0%B5+%D0%BD%D0%B0+%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B8+%D0%97%D0%A1%D0%A3.&location=%D0%9F%D1%96%D0%B4Wall"
     },
     {
       "id": "9619fba4-9c4e-4dc6-bb07-1c5248b5751f",
@@ -180,6 +192,18 @@
       "description": "Курси в межах модуля Жана Моне E-Jus Publicum: Європейські студії та система політик ЄС; Верховенство права в публічному управлінні; Правова апроксимація в Україні. Триватимуть січень–червень 2027 року, можливе онлайн навчання, викладання українською, безкоштовно для студентів з можливістю отримати сертифікат ECTS.",
       "url": "https://www.instagram.com/p/Dgkfxquqxm7/",
       "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+%D0%9D%D0%B0%D0%B1%D1%96%D1%80+%D0%BD%D0%B0+%D0%BA%D1%83%D1%80%D1%81%D0%B8+%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F+%D0%96%D0%B0%D0%BD%D0%B0+%D0%9C%D0%BE%D0%BD%D0%B5+E-Jus+Publicum&dates=20261225%2F20261226&details=%D0%9A%D1%83%D1%80%D1%81%D0%B8+%D0%B2+%D0%BC%D0%B5%D0%B6%D0%B0%D1%85+%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F+%D0%96%D0%B0%D0%BD%D0%B0+%D0%9C%D0%BE%D0%BD%D0%B5+E-Jus+Publicum%3A+%D0%84%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D1%96+%D1%81%D1%82%D1%83%D0%B4%D1%96%D1%97+%D1%82%D0%B0+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0+%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B8%D0%BA+%D0%84%D0%A1%3B+%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE+%D0%BF%D1%80%D0%B0%D0%B2%D0%B0+%D0%B2+%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D1%87%D0%BD%D0%BE%D0%BC%D1%83+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%96%D0%BD%D0%BD%D1%96%3B+%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B2%D0%B0+%D0%B0%D0%BF%D1%80%D0%BE%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%D1%86%D1%96%D1%8F+%D0%B2+%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%96.+%D0%A2%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D0%B8%D0%BC%D1%83%D1%82%D1%8C+%D1%81%D1%96%D1%87%D0%B5%D0%BD%D1%8C%E2%80%93%D1%87%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D1%8C+2027+%D1%80%D0%BE%D0%BA%D1%83%2C+%D0%BC%D0%BE%D0%B6%D0%BB%D0%B8%D0%B2%D0%B5+%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD+%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F%2C+%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F+%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%2C+%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%BE+%D0%B4%D0%BB%D1%8F+%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D1%96%D0%B2+%D0%B7+%D0%BC%D0%BE%D0%B6%D0%BB%D0%B8%D0%B2%D1%96%D1%81%D1%82%D1%8E+%D0%BE%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D1%82%D0%B8+%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D1%96%D0%BA%D0%B0%D1%82+ECTS.&location=%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD+%2F+%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90"
+    },
+    {
+      "id": "18f7424f-c6fb-4b58-a320-6956f20156b3",
+      "title": "Обговорення книги «Найдивовижніший злочин року» Еллі Картер",
+      "kind": "social",
+      "starts": "2026-12-27T12:00:00+00:00",
+      "ends": null,
+      "club": "Читацький клуб",
+      "location": "Онлайн",
+      "description": "Остання книжкова зустріч Читацького Клюбу в році, обговорення книги «Найдивовижніший злочин року» Еллі Картер. Попередня реєстрація за посиланням у шапці профілю.",
+      "url": "https://www.instagram.com/p/Dg7rRztFdCt/",
+      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9E%D0%B1%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F+%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8+%C2%AB%D0%9D%D0%B0%D0%B9%D0%B4%D0%B8%D0%B2%D0%BE%D0%B2%D0%B8%D0%B6%D0%BD%D1%96%D1%88%D0%B8%D0%B9+%D0%B7%D0%BB%D0%BE%D1%87%D0%B8%D0%BD+%D1%80%D0%BE%D0%BA%D1%83%C2%BB+%D0%95%D0%BB%D0%BB%D1%96+%D0%9A%D0%B0%D1%80%D1%82%D0%B5%D1%80&dates=20261227T120000Z%2F20261227T130000Z&details=%D0%9E%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%8F+%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%BE%D0%B2%D0%B0+%D0%B7%D1%83%D1%81%D1%82%D1%80%D1%96%D1%87+%D0%A7%D0%B8%D1%82%D0%B0%D1%86%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%9A%D0%BB%D1%8E%D0%B1%D1%83+%D0%B2+%D1%80%D0%BE%D1%86%D1%96%2C+%D0%BE%D0%B1%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F+%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8+%C2%AB%D0%9D%D0%B0%D0%B9%D0%B4%D0%B8%D0%B2%D0%BE%D0%B2%D0%B8%D0%B6%D0%BD%D1%96%D1%88%D0%B8%D0%B9+%D0%B7%D0%BB%D0%BE%D1%87%D0%B8%D0%BD+%D1%80%D0%BE%D0%BA%D1%83%C2%BB+%D0%95%D0%BB%D0%BB%D1%96+%D0%9A%D0%B0%D1%80%D1%82%D0%B5%D1%80.+%D0%9F%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%8F+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F+%D0%B7%D0%B0+%D0%BF%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F%D0%BC+%D1%83+%D1%88%D0%B0%D0%BF%D1%86%D1%96+%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E.&location=%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD"
     }
   ]
 }
