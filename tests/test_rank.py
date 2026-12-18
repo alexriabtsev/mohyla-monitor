@@ -233,3 +233,25 @@ def test_same_event_rule_skips_two_social_posts():
     a = mk(url="https://x.com/u/status/1", title="Analyst at institute. " + bio, kind="social")
     b = mk(url="https://x.com/u/status/2", title="Commentary for magazine. " + bio, kind="social")
     assert len(dedupe([a, b])) == 2
+
+
+SKYFALL_LATER = [
+    "Українська SkyFall відкрила в Могилянці лабораторію для збирання та випробування дронів",
+    "SkyFall engineering laboratory for drone and robotics development opened at Kyiv-Mohyla Academy",
+    "SkyFall відкрила інженерну лабораторію для роботи з безпілотними системами та робототехнікою в Могилянці",
+    "SkyFall has opened a laboratory at Mohyla Academy for assembling and testing FPV drones",
+]
+
+
+def test_dedupe_same_event_across_wording_and_language():
+    items = [mk(url=f"https://m{i}.ua/n", title=t, source=f"gnews:M{i}", hours=1 + i, score=5.0 - i)
+             for i, t in enumerate([SKYFALL[0], *SKYFALL_LATER])]
+    assert len(dedupe(items)) == 1
+
+
+def test_brand_rule_ignores_platform_names_and_old_items():
+    a = mk(url="https://a.ua/1", title="Випускниця Могилянки запустила курс на YouTube")
+    b = mk(url="https://b.ua/1", title="НаУКМА проведе день відкритих дверей на YouTube")
+    assert len(dedupe([a, b])) == 2
+    old = mk(url="https://c.ua/1", title=SKYFALL_LATER[1], hours=24 * 4)
+    assert drop_repeats([mk(url="https://d.ua/1", title=SKYFALL[1])], [old]) != []

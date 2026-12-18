@@ -28,8 +28,14 @@ _NON_WORD = re.compile(r"[^\w]+", re.UNICODE)
 # say nothing about which event it is. Only for items published close together.
 STEM_LEN = 5
 EVENT_MIN_SHARED = 4
-EVENT_JACCARD = 0.4
+EVENT_OVERLAP = 0.5         # shared stems / stems of the shorter title
 EVENT_WINDOW_HOURS = 72
+BRAND_WINDOW_HOURS = 48
+# A CamelCase Latin name (SkyFall, MacPaw) is rare enough to identify an event, in any
+# language; platform and Mohyla names are not.
+_BRAND = re.compile(r"\b[A-Z][a-z]+[A-Z][A-Za-z]*\b")
+_COMMON_BRANDS = frozenset({"naukma", "youtube", "linkedin", "tiktok", "facebook", "instagram",
+                            "whatsapp", "iphone", "chatgpt", "openai", "github", "mohylaukma"})
 _MIN_STEM_WORD = 3
 _GENERIC_STEMS = frozenset({
     "могил", "наукм", "києво", "акаде", "універ", "kyiv", "mohyl", "naukm", "acade",
@@ -122,6 +128,7 @@ class _Keys:
     lead: str   # title as a text opening (cross-posts: Instagram titles are the post's start)
     body: str
     stems: frozenset[str]   # distinctive title stems, for the same-event rule
+    brands: frozenset[str]  # CamelCase names in the title, lowercased
     published: datetime
     social: bool
 
@@ -131,16 +138,22 @@ def _stems(title: str) -> frozenset[str]:
                      if len(w) >= _MIN_STEM_WORD and w[:STEM_LEN] not in _GENERIC_STEMS)
 
 
+def _brands(title: str) -> frozenset[str]:
+    return frozenset(b.lower() for b in _BRAND.findall(title)) - _COMMON_BRANDS
+
+
 def _same_event(a: _Keys, b: _Keys) -> bool:
-    """Media write-ups of one event. Two social posts are left alone: page titles of social
-    posts can carry the author's bio, so one author's different posts look alike."""
+    """Media write-ups of one event: most distinctive title stems shared, or the same rare
+    CamelCase name. Two social posts are left alone: page titles of social posts can carry
+    the author's bio, so one author's different posts look alike."""
     if a.social and b.social:
         return False
-    if abs((a.published - b.published).total_seconds()) > EVENT_WINDOW_HOURS * 3600:
-        return False
+    hours = abs((a.published - b.published).total_seconds()) / 3600
+    if hours <= BRAND_WINDOW_HOURS and a.brands & b.brands:
+        return True
     shared = a.stems & b.stems
-    return (len(shared) >= EVENT_MIN_SHARED
-            and len(shared) / len(a.stems | b.stems) >= EVENT_JACCARD)
+    return (hours <= EVENT_WINDOW_HOURS and len(shared) >= EVENT_MIN_SHARED
+            and len(shared) / min(len(a.stems), len(b.stems)) >= EVENT_OVERLAP)
 
 
 def _keys(item: Item) -> _Keys:
@@ -150,7 +163,8 @@ def _keys(item: Item) -> _Keys:
         lead = lead[:-1]  # cut mid-word by the platform
     return _Keys(canonical_url(item.url), title, _text_key(item),
                  " ".join(lead) if len(lead) >= MIN_LEAD_TOKENS else "",
-                 _norm_title(item.text), _stems(title), item.published, item.kind == "social")
+                 _norm_title(item.text), _stems(title), _brands(item.title), item.published,
+                 item.kind == "social")
 
 
 def _opens(lead: str, body: str) -> bool:

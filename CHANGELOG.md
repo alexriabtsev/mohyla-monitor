@@ -4,7 +4,8 @@
 ### Features
 - Same event, different words: media write-ups published within 72 h that share at least 4
   distinctive title stems (5-letter stems cover declension; Mohyla's own names and function
-  words don't count) and 40% of them are one story — in an issue and across days.
+  words don't count), half of the shorter title's, are one story — in an issue and across
+  days. Within 48 h, a shared rare CamelCase name (SkyFall) is enough, in any language.
   "SkyFall відкрив лабораторію у Могилянці" / "SkyFall відкрила лабораторію у НаУКМА" now fold.
 - Graduate base: the 1997–2005 cohort pages are parsed correctly. Their "Cпеціалісти" heading
   starts with a Latin C and the master's list is headed "Маґістеріум" (with ґ), so both were
@@ -23,8 +24,9 @@
 - Corrections live next to the data they fix (private repo), keyed by the opaque id, so the
   public repo never holds names.
 ### Notes & Caveats
-- Checked on every stored issue: ~250 pairs would have folded, all the same event (deaths,
-  awards, rankings, appointments, SkyFall). Two social posts are never folded by this rule:
+- Checked on every stored issue: ~370 pairs would have folded, nearly all the same event (deaths,
+  awards, rankings, appointments, SkyFall); the rest are close follow-ups (an archive interview
+  next to the obituary), which stay reachable under «також». Two social posts are never folded by this rule:
   X page titles carry the author's bio, so one author's different posts looked alike.
 - Masters of 1997–2005 have no faculty: the "Маґістеріум" lists don't give one.
 
