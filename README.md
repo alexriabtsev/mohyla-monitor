@@ -41,6 +41,13 @@ Workflow підтягує його read-only deploy-ключем (секрет `
 публічному матеріалі з контекстом Могилянки (чіп «випускник · ФЕН 2003»).
 Відсутні в архіві: 2006–2007 (лише Flash), 2009–2010, 2017, 2019+.
 
+Ручні виправлення (наприклад, коли випускник повідомив про помилку) — у
+`data/private/corrections.json` приватного репозиторію: ключ — id `alumni:<hash>`, значення —
+`full_name` і список `records` (`year`, `degree`, `faculty`, `specialty`). Вони замінюють
+розпарсені записи людини при кожній перебудові. Якщо Wayback відповідає 503, перебудова не
+зберігає неповну базу; щоб повторні запуски не качали все заново:
+`MOHYLA_ARCHIVE_CACHE=/tmp/archcache python -m mohyla.cli archive`.
+
 ## Запуск локально
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt

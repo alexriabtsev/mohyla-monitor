@@ -14,7 +14,8 @@ import logging
 import re
 import time
 from dataclasses import dataclass
-from typing import Iterable, Sequence
+from pathlib import Path
+from typing import Any, Iterable, Mapping, Sequence
 
 import httpx
 
@@ -29,7 +30,14 @@ _LETTER = "а-яіїєґ'’`ʼ"
 _FULL_NAME = re.compile(
     rf"^(?:\d+\.\s*)?([А-ЯІЇЄҐ][{_LETTER}-]+)\s+([А-ЯІЇЄҐ][{_LETTER}-]+)\s+"
     rf"([А-ЯІЇЄҐ][{_LETTER}]+(?:ович|евич|євич|ївна|івна|овна|ич|іч))$")
-_DEGREES = {"бакалавр": "бакалавр", "магістр": "магістр", "спеціаліст": "спеціаліст"}
+# heading prefix -> degree; "магістер" covers "Маґістеріум" (2002–2005 pages) once ґ -> г
+_DEGREES = {"бакалавр": "бакалавр", "магістр": "магістр", "магістер": "магістр",
+            "спеціаліст": "спеціаліст"}
+_HEADING_WORDS = 4
+# Latin letters typed into Cyrillic headings ("Cпеціалісти" starts with a Latin C)
+_LOOKALIKES = str.maketrans("aceiopxґ", "асеіорхг")
+_QUOTES = "“”„\"«»"
+KMBS = "Києво-Могилянська бізнес-школа"
 _SKIP = re.compile(r"^(\d+\.?|\d{4}|-->|.*:.*)$")  # numbering, years, TOC "Бакалаври: ..."
 
 
@@ -64,22 +72,38 @@ def text_chunks(raw: bytes) -> list[str]:
     return [c for c in chunks if c]
 
 
-def _degree(chunk: str) -> str | None:
-    low = chunk.lower()
-    if len(low) > 20:
+def _degree(chunk: str) -> tuple[str, str] | None:
+    """A degree heading -> (degree, programme named after it), e.g.
+    'Маґістри Бізнес-Адміністрування' -> ('магістр', 'Бізнес-адміністрування')."""
+    words = chunk.split()
+    if not words or len(words) > _HEADING_WORDS:
         return None
-    return next((v for k, v in _DEGREES.items() if low.startswith(k)), None)
+    first = words[0].lower().translate(_LOOKALIKES)
+    degree = next((v for k, v in _DEGREES.items() if first.startswith(k)), None)
+    if degree is None:
+        return None
+    rest = " ".join(words[1:]).strip(_QUOTES + " ")
+    return degree, (rest[:1].upper() + rest[1:].lower()) if rest else ""
+
+
+def _is_kmbs_note(chunk: str) -> bool:
+    """'(випускники Києво-Могилянської Бізнес-Школи)' under a kmbs degree heading."""
+    return chunk.startswith("(") and "бізнес-школ" in chunk.lower()
 
 
 def parse_cohort_page(raw: bytes, year: int) -> list[Graduate]:
-    """Stateful walk: headings set context, full names become Graduate records."""
+    """Stateful walk: headings set context, full names become Graduate records.
+    A degree heading resets the faculty, so a list without faculty headings (the 2002–2005
+    "Маґістеріум") gets none instead of inheriting the previous section's."""
     degree = faculty = specialty = ""
     out: list[Graduate] = []
     for chunk in text_chunks(raw):
         if _SKIP.match(chunk):
             continue
         if (d := _degree(chunk)) is not None:
-            degree, faculty, specialty = d, "", ""
+            (degree, specialty), faculty = d, ""
+        elif _is_kmbs_note(chunk):
+            faculty = KMBS
         elif chunk.startswith(("Факультет", "Інститут", "Школа")) and len(chunk) < 90:
             faculty, specialty = chunk, ""
         elif m := _FULL_NAME.match(chunk):
@@ -99,6 +123,27 @@ def _describe(grads: Sequence[Graduate]) -> str:
     parts = [f"{g.degree or 'випуск'} {g.year}" + (f", {g.faculty}" if g.faculty else "")
              for g in sorted(grads, key=lambda g: g.year)]
     return "Випускник(ця) НаУКМА: " + "; ".join(parts)
+
+
+def apply_corrections(grads: Sequence[Graduate], corrections: Mapping[str, Any]) -> list[Graduate]:
+    """Replace the parsed records of each corrected person (keyed by archive id) with the
+    records given, e.g. what the graduate told us; a person not on the pages is added.
+    Entry: {"full_name": "Прізвище Ім'я По батькові", "records": [{year, degree, faculty?,
+    specialty?}], ...notes}. Malformed entries are logged and skipped."""
+    out = [g for g in grads if archive_id(g.full_name) not in corrections]
+    for pid, entry in corrections.items():
+        try:
+            surname, first, patronymic = str(entry["full_name"]).split()
+            if archive_id(entry["full_name"]) != pid:
+                raise ValueError(f"full_name does not hash to {pid}")
+            out.extend(Graduate(surname, first, patronymic, year=int(r["year"]),
+                                degree=str(r.get("degree", "")), faculty=str(r.get("faculty", "")),
+                                specialty=str(r.get("specialty", "")))
+                       for r in entry["records"])
+        except (KeyError, TypeError, ValueError) as exc:
+            log.error("archive correction %s skipped: %s", pid, exc)
+            out.extend(g for g in grads if archive_id(g.full_name) == pid)
+    return out
 
 
 def to_people(grads: Iterable[Graduate], source: str) -> list[Person]:
@@ -147,22 +192,39 @@ def cohort_label(person: Person) -> str:
     return ", ".join(dict.fromkeys(labels))
 
 
-def fetch_archive(client: httpx.Client, pages: Sequence[dict], delay: float = 2.0) -> list[Graduate]:
-    """Download each configured snapshot ({year, url, ts}) and parse it. Failures are logged."""
+def _cached_fetch(client: httpx.Client, url: str, cache: Path | None) -> tuple[bytes, bool]:
+    """Page bytes and whether they came from the cache (Wayback often answers 503)."""
+    path = cache / (hashlib.sha256(url.encode()).hexdigest()[:16] + ".html") if cache else None
+    if path and path.exists():
+        return path.read_bytes(), True
+    raw = fetch(client, url).content
+    if path:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(raw)
+    return raw, False
+
+
+def fetch_archive(client: httpx.Client, pages: Sequence[dict], delay: float = 2.0,
+                  cache: Path | None = None) -> tuple[list[Graduate], list[int]]:
+    """Download each configured snapshot ({year, url, ts}) and parse it. With `cache`, pages
+    already downloaded are read from it, so a re-run only fetches what failed before.
+    Returns the graduates and the years whose page could not be fetched."""
     grads: list[Graduate] = []
+    failed: list[int] = []
     for i, page in enumerate(pages):
         url = WAYBACK.format(ts=page["ts"], url=page["url"])
         try:
-            raw = fetch(client, url).content
+            raw, cached = _cached_fetch(client, url, cache)
         except FetchError as exc:
             log.warning("archive %s failed: %s", page["year"], exc.reason)
+            failed.append(int(page["year"]))
             continue
         found = parse_cohort_page(raw, int(page["year"]))
         log.info("archive %s: %d graduates", page["year"], len(found))
         grads.extend(found)
-        if i < len(pages) - 1:
+        if not cached and i < len(pages) - 1:
             time.sleep(delay)
-    return grads
+    return grads, failed
 
 
 def without_public(archived: Sequence[Person], public: Sequence[Person]) -> list[Person]:

@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.6.0] - 2026-12-18
+### Features
+- Graduate base: the 1997–2005 cohort pages are parsed correctly. Their "Cпеціалісти" heading
+  starts with a Latin C and the master's list is headed "Маґістеріум" (with ґ), so both were
+  missed and every specialist and master was filed as a bachelor of the last faculty above.
+- A degree heading resets the faculty: a list without faculty headings gets no faculty
+  instead of inheriting one. kmbs lists (MBA, "Менеджмент організацій") get faculty kmbs
+  and the programme as specialty.
+- Hand corrections: `data/private/corrections.json` (private repo) replaces a graduate's
+  records by archive id, e.g. after the graduate points out an error; applied on every rebuild.
+- `archive` refuses to save when any page failed to download (a Wayback 503 used to drop a
+  whole cohort), and `MOHYLA_ARCHIVE_CACHE=<dir>` keeps fetched pages so a re-run only
+  fetches the missing ones.
+### Design Rationale
+- Fixing the parser, not only the reported record: the same headings mislabelled about
+  1,900 records in nine cohorts (1997–2005).
+- Corrections live next to the data they fix (private repo), keyed by the opaque id, so the
+  public repo never holds names.
+### Notes & Caveats
+- Masters of 1997–2005 have no faculty: the "Маґістеріум" lists don't give one.
+
 ## [0.5.1] - 2026-11-21
 ### Features
 - The site is deployed by the workflow itself (`deploy-site`, `.github/workflows/pages.yml`):

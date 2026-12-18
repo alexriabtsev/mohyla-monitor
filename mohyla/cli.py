@@ -2,11 +2,14 @@
 from __future__ import annotations
 
 import argparse
+import json
+import os
 import logging
 import sys
 from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from functools import partial
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from mohyla import digest, events_page, rank, state
@@ -53,21 +56,51 @@ def cmd_people(cfg: dict) -> int:
 
 
 PRIVATE_DIR_NAME = "private"
+CORRECTIONS_FILE = "corrections.json"   # in data/private/: hand fixes, e.g. from the graduate
+
+
+def _load_corrections() -> dict:
+    """data/private/corrections.json ({archive id: entry}); missing or unreadable -> {}."""
+    path = DATA_DIR / PRIVATE_DIR_NAME / CORRECTIONS_FILE
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        log.error("archive corrections unreadable (%s): %s", path, exc)
+        return {}
+    if not isinstance(data, dict):
+        log.error("archive corrections: expected an object keyed by archive id")
+        return {}
+    return {k: v for k, v in data.items() if k.startswith("alumni:")}
 DISCOVERY_KEYS = ("telegram_discovered", "facebook_discovered")
+
+
+def _archive_cache() -> Path | None:
+    """Optional page cache for rebuilds: MOHYLA_ARCHIVE_CACHE=<dir> (keep it out of git)."""
+    value = os.environ.get("MOHYLA_ARCHIVE_CACHE", "").strip()
+    return Path(value) if value else None
 
 
 def cmd_archive(cfg: dict) -> int:
     """Rebuild the private graduate base from archived cohort pages."""
     pages = cfg.get("alumni_archive_pages") or []
     with make_client(cfg["user_agent"]) as client:
-        grads = archive.fetch_archive(client, pages)
+        grads, failed = archive.fetch_archive(client, pages, cache=_archive_cache())
+    if failed:   # a partial rebuild would silently drop whole cohorts
+        log.error("archive pages failed for %s; keeping the old base, retry later",
+                  ", ".join(map(str, failed)))
+        return 1
+    corrections = _load_corrections()
+    grads = archive.apply_corrections(grads, corrections)
     people = archive.to_people(grads, "web.archive.org: alumni.ukma.edu.ua / ukma.kiev.ua")
     private = store.load_people(data_dir=DATA_DIR / PRIVATE_DIR_NAME)
     if len(people) < MIN_PEOPLE_RATIO * len(private) or not people:
         log.error("archive base would shrink %d -> %d; keeping the old one", len(private), len(people))
         return 1
     store.save_people(people, data_dir=DATA_DIR / PRIVATE_DIR_NAME)
-    log.info("archive: %d records, %d people", len(grads), len(people))
+    log.info("archive: %d records, %d people, %d corrected", len(grads), len(people),
+             len(corrections))
     return 0
 
 
