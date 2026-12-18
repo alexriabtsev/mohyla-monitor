@@ -203,3 +203,33 @@ def test_dedupe_merges_identical_text():
 def test_dedupe_keeps_short_equal_texts_apart():
     a, b = mk(url="https://a.ua/1", title="Перша назва"), mk(url="https://b.ua/2", title="Інша назва")
     assert len(dedupe([replace(a, text="Фото"), replace(b, text="Фото")])) == 2
+
+
+SKYFALL = [
+    "Виробник дронів SkyFall відкрив лабораторію FPV Innovation Space у Могилянці. Що там буде для студентів",
+    "Українська SkyFall відкрила лабораторію FPV-дронів у НаУКМА",
+    "SkyFall відкрила в Могилянці лабораторію для збирання та тестування FPV-дронів",
+]
+
+
+def test_dedupe_same_event_in_different_words():
+    items = [mk(url=f"https://m{i}.ua/n", title=t, source=f"gnews:M{i}", hours=1 + i, score=3.0 - i)
+             for i, t in enumerate(SKYFALL)]
+    other = mk(url="https://o.ua/n", title="У Могилянці відкрили лабораторію робототехніки для студентів")
+    out = dedupe([*items, other])
+    assert len(out) == 2
+    assert sorted(a["source"] for a in out[0].extra["also"]) == ["gnews:M1", "gnews:M2"]
+
+
+def test_same_event_rule_needs_closeness_in_time():
+    new = mk(url="https://n.ua/1", title=SKYFALL[1], hours=1)
+    old = mk(url="https://o.ua/1", title=SKYFALL[2], hours=24 * 6)   # a week-old story
+    assert drop_repeats([new], [old]) == [new]
+    assert drop_repeats([new], [replace(old, published=NOW - timedelta(hours=30))]) == []
+
+
+def test_same_event_rule_skips_two_social_posts():
+    bio = "Editor of ibidem book series on Soviet and post Soviet politics and society"
+    a = mk(url="https://x.com/u/status/1", title="Analyst at institute. " + bio, kind="social")
+    b = mk(url="https://x.com/u/status/2", title="Commentary for magazine. " + bio, kind="social")
+    assert len(dedupe([a, b])) == 2

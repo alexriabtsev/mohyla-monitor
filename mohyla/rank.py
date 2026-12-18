@@ -23,6 +23,21 @@ MIN_ACHIEVEMENTS = 5
 
 _NON_WORD = re.compile(r"[^\w]+", re.UNICODE)
 
+# Same event in other words ("SkyFall відкрив лабораторію у Могилянці" / "SkyFall відкрила
+# лабораторію у НаУКМА"): word stems cover declension; Mohyla's own names and function words
+# say nothing about which event it is. Only for items published close together.
+STEM_LEN = 5
+EVENT_MIN_SHARED = 4
+EVENT_JACCARD = 0.4
+EVENT_WINDOW_HOURS = 72
+_MIN_STEM_WORD = 3
+_GENERIC_STEMS = frozenset({
+    "могил", "наукм", "києво", "акаде", "універ", "kyiv", "mohyl", "naukm", "acade",
+    "unive", "kmbs", "студе",
+    "для", "що", "там", "буде", "про", "від", "після", "або", "яка", "який", "які", "його",
+    "її", "свої", "своїм", "був", "була", "він", "вона", "ким", "чому", "яких", "the", "and", "for", "with", "from", "this", "that", "how", "what",
+})
+
 
 @lru_cache(maxsize=64)
 def _compile(patterns: tuple[str, ...]) -> re.Pattern[str] | None:
@@ -106,6 +121,26 @@ class _Keys:
     text: str   # whole body, only when long enough to identify a story
     lead: str   # title as a text opening (cross-posts: Instagram titles are the post's start)
     body: str
+    stems: frozenset[str]   # distinctive title stems, for the same-event rule
+    published: datetime
+    social: bool
+
+
+def _stems(title: str) -> frozenset[str]:
+    return frozenset(w[:STEM_LEN] for w in title.split()
+                     if len(w) >= _MIN_STEM_WORD and w[:STEM_LEN] not in _GENERIC_STEMS)
+
+
+def _same_event(a: _Keys, b: _Keys) -> bool:
+    """Media write-ups of one event. Two social posts are left alone: page titles of social
+    posts can carry the author's bio, so one author's different posts look alike."""
+    if a.social and b.social:
+        return False
+    if abs((a.published - b.published).total_seconds()) > EVENT_WINDOW_HOURS * 3600:
+        return False
+    shared = a.stems & b.stems
+    return (len(shared) >= EVENT_MIN_SHARED
+            and len(shared) / len(a.stems | b.stems) >= EVENT_JACCARD)
 
 
 def _keys(item: Item) -> _Keys:
@@ -115,7 +150,7 @@ def _keys(item: Item) -> _Keys:
         lead = lead[:-1]  # cut mid-word by the platform
     return _Keys(canonical_url(item.url), title, _text_key(item),
                  " ".join(lead) if len(lead) >= MIN_LEAD_TOKENS else "",
-                 _norm_title(item.text))
+                 _norm_title(item.text), _stems(title), item.published, item.kind == "social")
 
 
 def _opens(lead: str, body: str) -> bool:
@@ -125,7 +160,7 @@ def _opens(lead: str, body: str) -> bool:
 def _same_story(a: _Keys, b: _Keys) -> bool:
     return (a.url == b.url or _titles_similar(a.title, b.title)
             or bool(a.text and a.text == b.text)
-            or _opens(a.lead, b.body) or _opens(b.lead, a.body))
+            or _opens(a.lead, b.body) or _opens(b.lead, a.body) or _same_event(a, b))
 
 
 def dedupe(items: Sequence[Item]) -> list[Item]:
