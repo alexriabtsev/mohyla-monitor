@@ -13,7 +13,7 @@
         "wd:Q87159"
       ],
       "category": "community",
-      "score": 4.178021677424059,
+      "score": 4.169816437870207,
       "extra": {
         "handle": "UmlandAndreas",
         "keep_reason": "keyword",
@@ -30,7 +30,7 @@
       "author": "",
       "person_ids": [],
       "category": "science",
-      "score": 3.1148702902322105,
+      "score": 3.108752979484725,
       "extra": {
         "keep_reason": "keyword",
         "body_match": false
@@ -48,7 +48,7 @@
         "wd:Q12094329"
       ],
       "category": "community",
-      "score": 2.8571586078667712,
+      "score": 2.8515474184975114,
       "extra": {
         "query": "\"НаУКМА\"",
         "publisher_url": "https://dif.org.ua",
@@ -63,6 +63,22 @@
       }
     },
     {
+      "url": "https://www.threads.com/@the_project_ua/post/DhFqM5VEiBJ/%D0%BA%D0%B8%D1%94%D0%B2%D0%BE-%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%8F-%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%BE-%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D1%94-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%B7-%D1%83%D1%81%D1%96%D1%94%D1%97-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D0%BF%D1%80%D0%B0%D0%B2%D1%83-%D1%96-",
+      "title": "Києво-Могилянська академія безкоштовно навчає ...",
+      "text": "Києво-Могилянська академія безкоштовно навчає студентів з усієї України праву і політикам ЄС. Три онлайн-курси з січня до червня 2027 року, після них сертифікат",
+      "source": "web:threads.com",
+      "kind": "social",
+      "published": "2026-12-18T11:35:40.419000+00:00",
+      "author": "",
+      "person_ids": [],
+      "category": "students",
+      "score": 2.71210200827222,
+      "extra": {
+        "keep_reason": "keyword",
+        "body_match": false
+      }
+    },
+    {
       "url": "https://x.com/TarasKuzio/status/2133698167053091124",
       "title": "Anatol Lieven.",
       "text": "Anatol Lieven. National University of Kyiv Mohyla Academy. Winner of Peterson Literary Prize for book Russian Nationalism and Russian-Ukrainian",
@@ -72,9 +88,25 @@
       "author": "Taras Kuzio",
       "person_ids": [],
       "category": "achievement",
-      "score": 2.535230880336166,
+      "score": 2.5302519265863834,
       "extra": {
         "handle": "TarasKuzio",
+        "keep_reason": "keyword",
+        "body_match": false
+      }
+    },
+    {
+      "url": "https://www.threads.com/@lacriza/post/DhFiZvRkTyC/%D0%B1%D1%83%D1%82%D0%B8-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%BA%D0%BE%D1%8E-%D1%83-21-%D1%81%D1%82%D0%BE%D0%BB%D1%96%D1%82%D1%82%D1%96-%D1%86%D0%B5-%D0%BA%D0%BE%D0%BB%D0%B8-%D0%B2-%D1%82%D0%B5%D0%B1%D0%B5-%D0%BE%D0%B4%D0%B8%D0%BD-%D0%B4%D1%96%D0%B4-%D0%BF%D0%B0%D1%80%D1%82%D1%96%D0%B9%D0%BD%D0%B8%D0%B9-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D1%96%D0%BE%D0%BD%D0%B5%D1%80-%D1%96%D0%BD%D1%88%D0%B8%D0%B9-",
+      "title": "бути українкою у 21 столітті це коли в тебе один дід ...",
+      "text": "... Могилянку, знаєш 5 мов, працюєш в корейській компанії і намагаєшся вижити під їбучими російськими дронами P.S. так, сімейні свята були нескучні . Log in.",
+      "source": "web:threads.com",
+      "kind": "social",
+      "published": "2026-12-18T10:27:31.324000+00:00",
+      "author": "",
+      "person_ids": [],
+      "category": "community",
+      "score": 2.296503330999474,
+      "extra": {
         "keep_reason": "keyword",
         "body_match": false
       }
@@ -89,7 +121,7 @@
       "author": "kmbs.ua",
       "person_ids": [],
       "category": "achievement",
-      "score": 2.106841122544273,
+      "score": 2.102703485775705,
       "extra": {
         "keep_reason": "keyword",
         "body_match": false
@@ -105,7 +137,7 @@
       "author": "",
       "person_ids": [],
       "category": "students",
-      "score": 1.8323894723468617,
+      "score": 1.8287908326706228,
       "extra": {
         "keep_reason": "keyword",
         "body_match": false
@@ -121,7 +153,7 @@
       "author": "",
       "person_ids": [],
       "category": "achievement",
-      "score": 1.8104576783746067,
+      "score": 1.8069021106681378,
       "extra": {
         "keep_reason": "keyword",
         "body_match": false
@@ -137,7 +169,7 @@
       "author": "Forbes.ua",
       "person_ids": [],
       "category": "students",
-      "score": 1.6704209121741713,
+      "score": 1.6671403634364241,
       "extra": {
         "query": "\"Могилянка\" OR \"Могилянки\" OR \"Могилянці\"",
         "publisher_url": "https://forbes.ua",
@@ -151,6 +183,26 @@
           {
             "source": "gnews:LIGA.net",
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkNEOV9lXzdnZmpITG9GVVljYmpCc2xHQ2JqZEFsamdGbzRVWlRpcHk4clFsUjJ3dzlmcU1tU21Wa1otTkJRVEFiam1NWlBuUVZNcERLNEN1ODFYa25KbzlpTS1VMDZ4bFJ3QzhmX2NqNGtxeXBKMVM0UDhfU2VEdkpDdEpkYS1pREVCeFpWak5vN29iNThvS3piZl9OY2hHUE1jTzh5Y3BLSERydzBnYTMwWEZUWXJKQzMxeVBxR3ZKYjZCNktZ0gHMAUFVX3lxTE5JTGttc200RmNhaWtWZ1N1MV9nblJXYkhpR3Fpc29sLVRvTTN3c1J5dmxxRFo0c3daVmd0VlR0QThSc3lpQU8tS19xamZFN25TbzVNaVNhdG1ILVpwMWpPQ21yR2FpSG1WblVoMkF3R3A5b2tmWXRLMXRhcGMxdUZQTXludXBxM0RIMDJxZ0xQY291TUFKT0gtXy1feWlfSk5UMnUzQUdQakJGSF9KVXpsRENqblRHSjBRdnFhVzdmODA4THdRSGtvMFZDOQ?oc=5"
+          },
+          {
+            "source": "gnews:Ukr.net",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xT01OdmlTQUF3amNDbUNnRUVUQUdHZk9MRnVwQy1KNHdjMXItV1E1bjI3aDVSRjJra0thTFVIREp5cXNUQllCeXpxRG82Wm5paHJULTh0ZS1vQVRZSUVnOE82SHFWVS12VXJwSg?oc=5"
+          },
+          {
+            "source": "gnews:dev.ua",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yOG1QSHdONi04ZXdjS2dXMVpZR3U3R1lIcEpmeWdkMnhRV2R3dlhlYnUwVzhGREJNRGNENUFKSjlUVE95czE4bkdIRnlWNGxINk9BcjRCQl9lTlJDRFlUOHNB?oc=5"
+          },
+          {
+            "source": "gnews:dev.ua",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hT3MxLVR2U1RpUGJDeExyTkFVRXFURVNkaGxlZFZzOHpJVEloZU1uOVdsVzZqbUdnWC15bjQzUXhGZlYwWHlyRk5RaThxT0E5cGVWdk1oQ1lLTGprMUx2RDlMME1KZw?oc=5"
+          },
+          {
+            "source": "gnews:Спільнота програмістів",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GaG9GUHhHS0g1VFN2SnluaDY1akQ0M1Q4Y2JjWE9maG9iVGs4RDlVdC1rZjdjTTlDU25nRVY4cWZtZW85d2JDekdpaDdaV0FXZkM3MG13TW10Y0dlX1pkekhRM0E2WGdfRVBzRmRnRzRFUQ?oc=5"
+          },
+          {
+            "source": "gnews:LIGA.net",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPci1OVHBaS2hKVlEteUtyUVIwajBHT1lycGM4MU4zenA2cDA1NWxzYWhnRVNqSU1LX29UQUdfR0FpN2RWcmh5MzI4YlpFMlVSbmRzN1NWUnNJWlV0aGVkWHRLM3VKSi1aUUxRXy00TjdhX0VYZDNuVGdqb0lHNnJsQjRiQWw1aWF2VDdSeHZSWWMyVGotMDduc3hUTmNMUnBPcWVMcC1lRUsyUzlxNUhWZHNpNk8wNU9CVk9ibFRHLUxWeW5VQ3puR0FSZ9IB0AFBVV95cUxNLWNIY3FXdkMxZGxZcUxIRXloeVBUSUJzTHpXdW5uTUt6VURPWjR1bUZvc2lNQnpPTXU1a2NZMUwtZjNTcm5LN0N1OUNFYUZ1NllSRFAxRDhBU2xsUEF3X0VURGRQMW51cEdtZDY5bmhWUXFOLXk3dUFoTWxndEdIcGpCekNCVjFYVlZHMnpPMjNHXzFKRnVQc0VpSXRGTDh4anE2T1ZFRVBVaDE2RDg2YnhFMmVhSTRrU3lhTmNvYnVuWmNoalk3TjVCekxNeFl6?oc=5"
           }
         ]
       }
@@ -165,100 +217,8 @@
       "author": "KyivMohyla",
       "person_ids": [],
       "category": "community",
-      "score": 1.5740758099055991,
+      "score": 1.5709844738395398,
       "extra": {
-        "keep_reason": "keyword",
-        "body_match": false
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xT01OdmlTQUF3amNDbUNnRUVUQUdHZk9MRnVwQy1KNHdjMXItV1E1bjI3aDVSRjJra0thTFVIREp5cXNUQllCeXpxRG82Wm5paHJULTh0ZS1vQVRZSUVnOE82SHFWVS12VXJwSg?oc=5",
-      "title": "Українська SkyFall відкрила в Могилянці лабораторію для збирання та випробування дронів",
-      "text": "Українська SkyFall відкрила в Могилянці лабораторію для збирання та випробування дронів Ukr.net",
-      "source": "gnews:Ukr.net",
-      "kind": "media",
-      "published": "2026-12-17T13:17:59+00:00",
-      "author": "Ukr.net",
-      "person_ids": [],
-      "category": "community",
-      "score": 1.4273072554364212,
-      "extra": {
-        "query": "\"Могилянка\" OR \"Могилянки\" OR \"Могилянці\"",
-        "publisher_url": "https://www.ukr.net",
-        "keep_reason": "keyword",
-        "body_match": false,
-        "also": [
-          {
-            "source": "gnews:dev.ua",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yOG1QSHdONi04ZXdjS2dXMVpZR3U3R1lIcEpmeWdkMnhRV2R3dlhlYnUwVzhGREJNRGNENUFKSjlUVE95czE4bkdIRnlWNGxINk9BcjRCQl9lTlJDRFlUOHNB?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "url": "https://www.instagram.com/reel/DhDhnwUN54I",
-      "title": "Хто кого: зумерський сленг чи академічна база AUK? Ми ...",
-      "text": "... Могилянки? Долучайтеся до KMA Winter School, що відбудеться 7–9 січня 2027 року. Заповнюйте анкету за покликанням у шапці профілю до 21",
-      "source": "web:instagram.com",
-      "kind": "social",
-      "published": "2026-12-17T15:42:12.993000+00:00",
-      "author": "",
-      "person_ids": [],
-      "category": "community",
-      "score": 1.3386815554511173,
-      "extra": {
-        "keep_reason": "keyword",
-        "body_match": false
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hT3MxLVR2U1RpUGJDeExyTkFVRXFURVNkaGxlZFZzOHpJVEloZU1uOVdsVzZqbUdnWC15bjQzUXhGZlYwWHlyRk5RaThxT0E5cGVWdk1oQ1lLTGprMUx2RDlMME1KZw?oc=5",
-      "title": "SkyFall engineering laboratory for drone and robotics development opened at Kyiv-Mohyla Academy",
-      "text": "SkyFall engineering laboratory for drone and robotics development opened at Kyiv-Mohyla Academy dev.ua",
-      "source": "gnews:dev.ua",
-      "kind": "media",
-      "published": "2026-12-17T10:55:00+00:00",
-      "author": "dev.ua",
-      "person_ids": [],
-      "category": "community",
-      "score": 1.332376630338616,
-      "extra": {
-        "query": "\"Kyiv-Mohyla Academy\" OR \"NaUKMA\"",
-        "publisher_url": "https://dev.ua",
-        "keep_reason": "keyword",
-        "body_match": false
-      }
-    },
-    {
-      "url": "https://www.threads.com/@ivannastetsyuk13/post/DhDWCaljcP2/%D1%8F-%D0%B7%D0%B0%D0%BA%D1%96%D0%BD%D1%87%D0%B8%D0%BB%D0%B0-%D1%88%D0%BA%D0%BE%D0%BB%D1%83-%D0%B2-1998-%D1%82%D1%80%D0%B8-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%96-%D0%B5%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8-%D1%96%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D1%96-%D0%B7%D0%B0%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0-%D1%96%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F",
-      "title": "Я закінчила школу в 1998 : три основні екзамени - Threads",
-      "text": "Перший раз для Могилянки, другий для НМУ, обидва прохідні на бюджет, тому мав змогу навчатися у топових ВНЗ країни (бюджет один раз можна",
-      "source": "web:threads.com",
-      "kind": "social",
-      "published": "2026-12-17T14:00:59.940000+00:00",
-      "author": "",
-      "person_ids": [],
-      "category": "community",
-      "score": 1.2750226262169735,
-      "extra": {
-        "keep_reason": "keyword",
-        "body_match": false
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GaG9GUHhHS0g1VFN2SnluaDY1akQ0M1Q4Y2JjWE9maG9iVGs4RDlVdC1rZjdjTTlDU25nRVY4cWZtZW85d2JDekdpaDdaV0FXZkM3MG13TW10Y0dlX1pkekhRM0E2WGdfRVBzRmRnRzRFUQ?oc=5",
-      "title": "SkyFall відкрила інженерну лабораторію для роботи з безпілотними системами та робототехнікою в Могилянці",
-      "text": "SkyFall відкрила інженерну лабораторію для роботи з безпілотними системами та робототехнікою в Могилянці Спільнота програмістів",
-      "source": "gnews:Спільнота програмістів",
-      "kind": "media",
-      "published": "2026-12-17T09:00:06+00:00",
-      "author": "Спільнота програмістів",
-      "person_ids": [],
-      "category": "community",
-      "score": 1.260687136667734,
-      "extra": {
-        "query": "\"Могилянка\" OR \"Могилянки\" OR \"Могилянці\"",
-        "publisher_url": "https://dou.ua",
         "keep_reason": "keyword",
         "body_match": false
       }
@@ -273,7 +233,7 @@
       "author": "Знай.ua",
       "person_ids": [],
       "category": "community",
-      "score": 1.2282495281514356,
+      "score": 1.2258373622058047,
       "extra": {
         "query": "\"Києво-Могилянська академія\" OR \"Києво-Могилянської академії\"",
         "publisher_url": "https://znaj.ua",
@@ -291,7 +251,7 @@
       "author": "MohylaJSchool",
       "person_ids": [],
       "category": "students",
-      "score": 1.1864509166978954,
+      "score": 1.184120839273214,
       "extra": {
         "keep_reason": "keyword",
         "body_match": false
@@ -307,27 +267,9 @@
       "author": "LIGA.net",
       "person_ids": [],
       "category": "community",
-      "score": 0.8082064747536579,
+      "score": 0.80661923365097,
       "extra": {
         "query": "\"Могилянка\" OR \"Могилянки\" OR \"Могилянці\"",
-        "publisher_url": "https://tech.liga.net",
-        "keep_reason": "body",
-        "body_match": true
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPci1OVHBaS2hKVlEteUtyUVIwajBHT1lycGM4MU4zenA2cDA1NWxzYWhnRVNqSU1LX29UQUdfR0FpN2RWcmh5MzI4YlpFMlVSbmRzN1NWUnNJWlV0aGVkWHRLM3VKSi1aUUxRXy00TjdhX0VYZDNuVGdqb0lHNnJsQjRiQWw1aWF2VDdSeHZSWWMyVGotMDduc3hUTmNMUnBPcWVMcC1lRUsyUzlxNUhWZHNpNk8wNU9CVk9ibFRHLUxWeW5VQ3puR0FSZ9IB0AFBVV95cUxNLWNIY3FXdkMxZGxZcUxIRXloeVBUSUJzTHpXdW5uTUt6VURPWjR1bUZvc2lNQnpPTXU1a2NZMUwtZjNTcm5LN0N1OUNFYUZ1NllSRFAxRDhBU2xsUEF3X0VURGRQMW51cEdtZDY5bmhWUXFOLXk3dUFoTWxndEdIcGpCekNCVjFYVlZHMnpPMjNHXzFKRnVQc0VpSXRGTDh4anE2T1ZFRVBVaDE2RDg2YnhFMmVhSTRrU3lhTmNvYnVuWmNoalk3TjVCekxNeFl6?oc=5",
-      "title": "SkyFall has opened a laboratory at Mohyla Academy for assembling and testing FPV drones",
-      "text": "SkyFall has opened a laboratory at Mohyla Academy for assembling and testing FPV drones LIGA.net",
-      "source": "gnews:LIGA.net",
-      "kind": "media",
-      "published": "2026-12-17T14:51:31+00:00",
-      "author": "LIGA.net",
-      "person_ids": [],
-      "category": "community",
-      "score": 0.7931757531607304,
-      "extra": {
-        "query": "\"Kyiv-Mohyla Academy\" OR \"NaUKMA\"",
         "publisher_url": "https://tech.liga.net",
         "keep_reason": "body",
         "body_match": true
@@ -343,7 +285,7 @@
       "author": "Інтернет-ресурс газети Галичина",
       "person_ids": [],
       "category": "community",
-      "score": 0.6422411535466909,
+      "score": 0.6409798526432828,
       "extra": {
         "query": "\"Києво-Могилянська академія\" OR \"Києво-Могилянської академії\"",
         "publisher_url": "https://galychyna.if.ua",
@@ -392,7 +334,7 @@
       "name": "websearch",
       "ok": true,
       "enabled": true,
-      "count": 27,
+      "count": 28,
       "message": ""
     }
   ],
