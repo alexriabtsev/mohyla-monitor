@@ -2288,6 +2288,15 @@
    ]
   },
   {
+   "a": "wd:Q12118939",
+   "b": "wd:Q85999996",
+   "kind": "comention",
+   "weight": 1.0,
+   "evidence": [
+    "https://t.me/fediienko_oleksandr/4610"
+   ]
+  },
+  {
    "a": "wd:Q12139367",
    "b": "wd:Q54860605",
    "kind": "comention",

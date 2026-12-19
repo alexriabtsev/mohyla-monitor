@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "url": "https://t.me/fediienko_oleksandr/4610",
+      "title": "📹Нова система бронювання: за і проти змін, які презентував Кабмін",
+      "text": "📹Нова система бронювання: за і проти змін, які презентував Кабмін 🔸Народний депутат від фракції «Слуга Народу» Олександр Федієнко заявив в етері Радіо Свобода, що нові правила бронювання нічого не змінять, і закликає уряд звернути увагу на 1,5 млн громадян, які не перебувають на військовому обліку. 🔸Натомість позафракційна депутатка Людмила Буймістер називає зміни спробою навести лад у системі й не бачить загроз для економіки. 🔸Військовослужбовець ЗСУ та нардеп попереднього скликання Ігор Луценко також сумнівається в ефективності нововведень. На його думку, вони можуть створити проблеми для економіки та забезпечення війська, але не дадуть очікуваного поповнення армії. ❤Радіо Свобода. Підписуйтесь / Усі наші соцмережі",
+      "source": "telegram:fediienko_oleksandr",
+      "kind": "social",
+      "published": "2026-12-18T19:54:42+00:00",
+      "author": "Олександр Федієнко 🇺🇦",
+      "person_ids": [
+        "wd:Q85999996",
+        "wd:Q12118939"
+      ],
+      "category": "community",
+      "score": 4.062596965771555,
+      "extra": {
+        "keep_reason": "person",
+        "body_match": false
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS09YTjFMUWc3cHhHV0QtZ2ZmMTNTTmVlbUZWRDZ5a3FWZVRMaE5xeENUVXRGalFtZjR1QldST3BOMWtReEM2VVdVeWZxMERiaUthYjlwUVhVVFJlR3ZNdFBMRzdYaEM1U0pPekNQLThtM0thbHZqb3ROSzBUNEZMSFVWWFc0MTBuTXZGN0V1REZEZ0UxLUxZV243ZVNRVnlFZ25BZTEtSG8tUUd2d3RreXVsSG05bmM4SmFoOA?oc=5",
+      "title": "Студенти Могилянки представлять свої розробки з ШІ та робототехніки на виставці у Лас-Вегасі",
+      "text": "Студенти Могилянки представлять свої розробки з ШІ та робототехніки на виставці у Лас-Вегасі Big Kyiv",
+      "source": "gnews:Big Kyiv",
+      "kind": "media",
+      "published": "2026-12-18T18:16:54+00:00",
+      "author": "Big Kyiv",
+      "person_ids": [],
+      "category": "students",
+      "score": 2.7174646304269205,
+      "extra": {
+        "query": "\"Могилянка\" OR \"Могилянки\" OR \"Могилянці\"",
+        "publisher_url": "https://bigkyiv.com.ua",
+        "keep_reason": "keyword",
+        "body_match": false
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVlVCaGh4bnNCWVlCY3R6bUZBU19mMXhOV1E2X0R0bTFXSTlZRTY5b255MkFEQnY2TWZuVXlaZnVudDc5eEtiR0hTQXhjMXA0YlBYV09KTHBnd0RCbmxfMnlXOWhWVGJFRkFFdUlnREtxUHUtYUlET083eHhYSDdFNmV0cTB4WW5jRjRvMll3bUlfVEhNd3JiMHpITlFOVklPNW5RTXBndkJpZ2JnUDlPVnBOUWZ1Z0Y3THZQNk5qS28yem1sbDY3UEFwWU1tc1prVTIyMUoyUFJhQlNyblY4?oc=5",
+      "title": "Вічна проблема людства: що вам важливіше – свобода чи достаток – Олексій Гарань прокоментував результати дослідження",
+      "text": "Вічна проблема людства: що вам важливіше – свобода чи достаток – Олексій Гарань прокоментував результати дослідження Фонд «Демократичні ініціативи» ім. Ілька Кучеріва",
+      "source": "gnews:Фонд «Демократичні ініціативи» ім. Ілька Кучеріва",
+      "kind": "media",
+      "published": "2026-12-18T14:03:14+00:00",
+      "author": "Фонд «Демократичні ініціативи» ім. Ілька Кучеріва",
+      "person_ids": [
+        "wd:Q12094329"
+      ],
+      "category": "science",
+      "score": 2.717272018357207,
+      "extra": {
+        "query": "\"НаУКМА\"",
+        "publisher_url": "https://dif.org.ua",
+        "keep_reason": "body",
+        "body_match": true
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "name": "rss",
+      "ok": true,
+      "enabled": true,
+      "count": 0,
+      "message": ""
+    },
+    {
+      "name": "google_news",
+      "ok": true,
+      "enabled": true,
+      "count": 4,
+      "message": ""
+    },
+    {
+      "name": "telegram",
+      "ok": true,
+      "enabled": true,
+      "count": 29,
+      "message": ""
+    },
+    {
+      "name": "bluesky",
+      "ok": true,
+      "enabled": false,
+      "count": 0,
+      "message": "disabled: set BSKY_HANDLE + BSKY_APP_PASSWORD"
+    },
+    {
+      "name": "facebook_apify",
+      "ok": true,
+      "enabled": true,
+      "count": 0,
+      "message": ""
+    },
+    {
+      "name": "websearch",
+      "ok": true,
+      "enabled": true,
+      "count": 2,
+      "message": ""
+    }
+  ],
+  "extra": {
+    "new_people": [],
+    "people": 277,
+    "archive": 8611,
+    "edges": 89
+  }
+}
