@@ -1,30 +1,6 @@
 {
-  "fetched": "2026-12-20T04:01:10.311172+00:00",
+  "fetched": "2026-12-21T04:01:09.617988+00:00",
   "items": [
-    {
-      "id": "5d079e98-d419-45ac-9d39-0a350eec72db",
-      "title": "Вертеп від Спудейського Братства",
-      "kind": "performance",
-      "starts": "2026-12-20T13:00:00+00:00",
-      "ends": null,
-      "club": "Спудейське Братство НаУКМА",
-      "location": "ПідWall",
-      "description": "Різдвяний Вертеп від Спудейського Братства, виступ для всіх охочих. Free donation, 30% з якого піде на потреби ЗСУ.",
-      "url": "https://www.instagram.com/p/Dg7gGcgoYfr/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%B5%D1%80%D1%82%D0%B5%D0%BF+%D0%B2%D1%96%D0%B4+%D0%A1%D0%BF%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0&dates=20261220T130000Z%2F20261220T140000Z&details=%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9+%D0%92%D0%B5%D1%80%D1%82%D0%B5%D0%BF+%D0%B2%D1%96%D0%B4+%D0%A1%D0%BF%D1%83%D0%B4%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%2C+%D0%B2%D0%B8%D1%81%D1%82%D1%83%D0%BF+%D0%B4%D0%BB%D1%8F+%D0%B2%D1%81%D1%96%D1%85+%D0%BE%D1%85%D0%BE%D1%87%D0%B8%D1%85.+Free+donation%2C+30%25+%D0%B7+%D1%8F%D0%BA%D0%BE%D0%B3%D0%BE+%D0%BF%D1%96%D0%B4%D0%B5+%D0%BD%D0%B0+%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B8+%D0%97%D0%A1%D0%A3.&location=%D0%9F%D1%96%D0%B4Wall"
-    },
-    {
-      "id": "917bfc46-d5a8-400a-bfd1-23b1a1e0c34f",
-      "title": "Лекція по Mythic Bastionland",
-      "kind": "talk",
-      "starts": "2026-12-20T13:00:00+00:00",
-      "ends": "2026-12-20T15:00:00+00:00",
-      "club": "KMA's GeekLab",
-      "location": "Підвал КМЦ",
-      "description": "Лекція про світ, правила та атмосферу НРІ Mythic Bastionland, щоб можна було одразу грати у ваншоти чи кампанії.",
-      "url": "https://www.instagram.com/p/DhD9vrUhWIv/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%9B%D0%B5%D0%BA%D1%86%D1%96%D1%8F+%D0%BF%D0%BE+Mythic+Bastionland&dates=20261220T130000Z%2F20261220T150000Z&details=%D0%9B%D0%B5%D0%BA%D1%86%D1%96%D1%8F+%D0%BF%D1%80%D0%BE+%D1%81%D0%B2%D1%96%D1%82%2C+%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0+%D1%82%D0%B0+%D0%B0%D1%82%D0%BC%D0%BE%D1%81%D1%84%D0%B5%D1%80%D1%83+%D0%9D%D0%A0%D0%86+Mythic+Bastionland%2C+%D1%89%D0%BE%D0%B1+%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0+%D0%B1%D1%83%D0%BB%D0%BE+%D0%BE%D0%B4%D1%80%D0%B0%D0%B7%D1%83+%D0%B3%D1%80%D0%B0%D1%82%D0%B8+%D1%83+%D0%B2%D0%B0%D0%BD%D1%88%D0%BE%D1%82%D0%B8+%D1%87%D0%B8+%D0%BA%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97.&location=%D0%9F%D1%96%D0%B4%D0%B2%D0%B0%D0%BB+%D0%9A%D0%9C%D0%A6"
-    },
     {
       "id": "312d8107-be9a-46e7-a454-1cd3254cc61f",
       "title": "Воркшоп із бадді: HR-менеджмент",

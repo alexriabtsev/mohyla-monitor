@@ -50,10 +50,6 @@
   ],
   "socials": [
    [
-    "facebook",
-    "100092170489440"
-   ],
-   [
     "instagram",
     "kyrylo.budanov"
    ],
@@ -64,6 +60,10 @@
    [
     "telegram",
     "Kyrylo_Budanov_Official"
+   ],
+   [
+    "facebook",
+    "100092170489440"
    ]
   ],
   "sources": [
@@ -168,6 +168,42 @@
   "prominence": 0.8191192289631661
  },
  {
+  "id": "wd:Q16696252",
+  "name_uk": "Антон Геращенко",
+  "name_en": "Anton Herashchenko",
+  "aliases": [
+   "Геращенко Антон Юрійович"
+  ],
+  "roles": [
+   "alumnus@kmbs"
+  ],
+  "description": "український громадський діяч, радник міністра внутрішніх справ України, народний депутат України 8-го скликання, вчитель",
+  "employers": [],
+  "socials": [
+   [
+    "facebook",
+    "anton.gerashchenko.7"
+   ],
+   [
+    "x",
+    "Gerashchenko_en"
+   ],
+   [
+    "x",
+    "Gerashchenko7"
+   ],
+   [
+    "telegram",
+    "Pravda_Gerashchenko"
+   ]
+  ],
+  "sources": [
+   "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%BA%D0%BE_%D0%90%D0%BD%D1%82%D0%BE%D0%BD_%D0%AE%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
+   "https://www.wikidata.org/wiki/Q16696252"
+  ],
+  "prominence": 0.7519185836123723
+ },
+ {
   "id": "wd:Q28807625",
   "name_uk": "Микола Овчаров",
   "name_en": "Mykola Ovcharov",
@@ -187,12 +223,12 @@
     "mykola.ovcharov"
    ],
    [
-    "linkedin",
-    "mykola-ovcharov-88a4b7150"
-   ],
-   [
     "x",
     "mykola_ovcharov"
+   ],
+   [
+    "linkedin",
+    "mykola-ovcharov-88a4b7150"
    ],
    [
     "facebook",
@@ -230,42 +266,6 @@
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q488211"
-  ],
-  "prominence": 0.7406022510826102
- },
- {
-  "id": "wd:Q16696252",
-  "name_uk": "Антон Геращенко",
-  "name_en": "Anton Herashchenko",
-  "aliases": [
-   "Геращенко Антон Юрійович"
-  ],
-  "roles": [
-   "alumnus@kmbs"
-  ],
-  "description": "український громадський діяч, радник міністра внутрішніх справ України, народний депутат України 8-го скликання, вчитель",
-  "employers": [],
-  "socials": [
-   [
-    "x",
-    "Gerashchenko_en"
-   ],
-   [
-    "x",
-    "Gerashchenko7"
-   ],
-   [
-    "facebook",
-    "anton.gerashchenko.7"
-   ],
-   [
-    "telegram",
-    "Pravda_Gerashchenko"
-   ]
-  ],
-  "sources": [
-   "https://uk.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%BA%D0%BE_%D0%90%D0%BD%D1%82%D0%BE%D0%BD_%D0%AE%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87",
-   "https://www.wikidata.org/wiki/Q16696252"
   ],
   "prominence": 0.7406022510826102
  },
@@ -380,8 +380,8 @@
    "Скалецька Зоряна Степанівна"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "Міністр охорони здоров'я України з 2019",
   "employers": [
@@ -425,8 +425,8 @@
    "Совсун Інна Романівна"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "український політик",
   "employers": [
@@ -572,6 +572,10 @@
   ],
   "socials": [
    [
+    "x",
+    "Mylovanov"
+   ],
+   [
     "facebook",
     "100004775745586"
    ]
@@ -603,6 +607,29 @@
   ],
   "sources": [
    "https://www.wikidata.org/wiki/Q651264"
+  ],
+  "prominence": 0.604471635932257
+ },
+ {
+  "id": "wd:Q12079200",
+  "name_uk": "Артем Чапай",
+  "name_en": "Artem Chapeye",
+  "aliases": [
+   "Водяний Антон Васильович"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "український письменник",
+  "employers": [],
+  "socials": [
+   [
+    "facebook",
+    "chapeye"
+   ]
+  ],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q12079200"
   ],
   "prominence": 0.604471635932257
  },
@@ -692,29 +719,6 @@
    "https://www.wikidata.org/wiki/Q118131641"
   ],
   "prominence": 0.604471635932257
- },
- {
-  "id": "wd:Q12079200",
-  "name_uk": "Артем Чапай",
-  "name_en": "Artem Chapeye",
-  "aliases": [
-   "Водяний Антон Васильович"
-  ],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "український письменник",
-  "employers": [],
-  "socials": [
-   [
-    "facebook",
-    "chapeye"
-   ]
-  ],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q12079200"
-  ],
-  "prominence": 0.5833054849228712
  },
  {
   "id": "wd:Q12152002",
@@ -974,8 +978,8 @@
    "Єрмоленко Володимир Анатолійович"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "український філософ",
   "employers": [
@@ -1070,16 +1074,16 @@
   "employers": [],
   "socials": [
    [
-    "x",
-    "Kovaliv_y"
-   ],
-   [
     "instagram",
     "yuliya.kovaliv"
    ],
    [
     "facebook",
     "yuliya.kovaliv"
+   ],
+   [
+    "x",
+    "Kovaliv_y"
    ]
   ],
   "sources": [
@@ -1268,16 +1272,16 @@
   "employers": [],
   "socials": [
    [
-    "facebook",
-    "Dmytro.Lunin"
-   ],
-   [
     "instagram",
     "dmytro.lunin"
    ],
    [
     "telegram",
     "DMYTROLUNIN"
+   ],
+   [
+    "facebook",
+    "Dmytro.Lunin"
    ]
   ],
   "sources": [
@@ -1421,8 +1425,8 @@
   "name_en": "Olena Semenyaka",
   "aliases": [],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "",
   "employers": [
@@ -2042,6 +2046,39 @@
   "prominence": 0.3915074910131681
  },
  {
+  "id": "wd:Q135615535",
+  "name_uk": "Любов Галан",
+  "name_en": "Liubov Halan",
+  "aliases": [],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "українська правозахисниця",
+  "employers": [
+   "Q6450969",
+   "Q33083028",
+   "Q114452906"
+  ],
+  "socials": [
+   [
+    "instagram",
+    "liubov.halan"
+   ],
+   [
+    "x",
+    "halanykha"
+   ],
+   [
+    "facebook",
+    "liubov.halan"
+   ]
+  ],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q135615535"
+  ],
+  "prominence": 0.3915074910131681
+ },
+ {
   "id": "wd:Q65966626",
   "name_uk": "Максим Пашковський",
   "name_en": "Maksym Pashkovskyi",
@@ -2089,7 +2126,7 @@
  {
   "id": "wd:Q12101605",
   "name_uk": "Митрофан Довгалевський",
-  "name_en": "",
+  "name_en": "Mytrofan Dovhalevsʹkyĭ",
   "aliases": [],
   "roles": [
    "staff"
@@ -2113,8 +2150,8 @@
    "Мінаков Михайло Анатолійович"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "",
   "employers": [
@@ -2535,8 +2572,8 @@
    "Іщенко Володимир Олександрович"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "український соціолог",
   "employers": [
@@ -2766,39 +2803,6 @@
   "prominence": 0.3372261973790022
  },
  {
-  "id": "wd:Q135615535",
-  "name_uk": "Любов Галан",
-  "name_en": "Liubov Halan",
-  "aliases": [],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "українська правозахисниця",
-  "employers": [
-   "Q6450969",
-   "Q33083028",
-   "Q114452906"
-  ],
-  "socials": [
-   [
-    "instagram",
-    "liubov.halan"
-   ],
-   [
-    "x",
-    "halanykha"
-   ],
-   [
-    "facebook",
-    "liubov.halan"
-   ]
-  ],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q135615535"
-  ],
-  "prominence": 0.3372261973790022
- },
- {
   "id": "wd:Q111436856",
   "name_uk": "Міріам Драгіна",
   "name_en": "Miriam Dragina",
@@ -2955,8 +2959,8 @@
    "Лютий Тарас Володимирович"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "український філософ",
   "employers": [
@@ -3200,12 +3204,12 @@
   "employers": [],
   "socials": [
    [
-    "x",
-    "tovaryshka"
-   ],
-   [
     "facebook",
     "anya.hrytsenko"
+   ],
+   [
+    "x",
+    "tovaryshka"
    ]
   ],
   "sources": [
@@ -3363,14 +3367,15 @@
  {
   "id": "wd:Q25441025",
   "name_uk": "Микола Картель",
-  "name_en": "",
+  "name_en": "Mykola Kartel",
   "aliases": [
-   "Картель Микола Тимофійович"
+   "Картель Микола Тимофійович",
+   "Микола Картель | М. Т. Картель | Картель М. Т."
   ],
   "roles": [
    "staff"
   ],
-  "description": "",
+  "description": "український хімік, доктор хімічних наук, професор, академік НАН України, фахівець у галузі фізичної хімії та хімії поверхні",
   "employers": [
    "Q1133013"
   ],
@@ -3428,8 +3433,8 @@
    "Бетлій Олена В'ячеславівна"
   ],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "українська історикиня",
   "employers": [
@@ -4987,8 +4992,8 @@
   "name_en": "Tanya Lokot",
   "aliases": [],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "дослідниця",
   "employers": [
@@ -5296,8 +5301,8 @@
   "name_en": "Anastasiia Navalikhina",
   "aliases": [],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "дослідник",
   "employers": [
@@ -5370,8 +5375,8 @@
   "name_en": "Anna Tokar",
   "aliases": [],
   "roles": [
-   "staff",
-   "alumnus"
+   "alumnus",
+   "staff"
   ],
   "description": "дослідниця",
   "employers": [
