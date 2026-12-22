@@ -2270,6 +2270,15 @@
    ]
   },
   {
+   "a": "alumni:d2bb6b3ce1ae",
+   "b": "alumni:dc32ca601c0a",
+   "kind": "comention",
+   "weight": 1.0,
+   "evidence": [
+    "https://www.facebook.com/KMAalumni/posts/pfbid0isXKsA9MCuTJzNgCbSg1HzvswFR8H6PSH5XTp1w2iogsNxYp66FjmAFAkX792bN4l"
+   ]
+  },
+  {
    "a": "wd:Q109336893",
    "b": "wd:Q4097480",
    "kind": "comention",

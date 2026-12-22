@@ -1,78 +1,6 @@
 {
-  "fetched": "2026-12-21T04:01:09.617988+00:00",
+  "fetched": "2026-12-22T04:01:11.553357+00:00",
   "items": [
-    {
-      "id": "312d8107-be9a-46e7-a454-1cd3254cc61f",
-      "title": "Воркшоп із бадді: HR-менеджмент",
-      "kind": "workshop",
-      "starts": "2026-12-21T17:00:00+00:00",
-      "ends": null,
-      "club": "Student Mobility NaUKMA",
-      "location": "Онлайн",
-      "description": "Перший воркшоп нового напряму SM — Воркшопи з бадді. Бадді Марія, що була на мобільності в UPEC (Франція), розповість про HR-менеджмент з курсу Clément Lemainque, зі сторони компанії та кандидата/ки.",
-      "url": "https://www.instagram.com/p/DhD2tKwEc1I/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%92%D0%BE%D1%80%D0%BA%D1%88%D0%BE%D0%BF+%D1%96%D0%B7+%D0%B1%D0%B0%D0%B4%D0%B4%D1%96%3A+HR-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82&dates=20261221T170000Z%2F20261221T180000Z&details=%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9+%D0%B2%D0%BE%D1%80%D0%BA%D1%88%D0%BE%D0%BF+%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE+%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D1%83+SM+%E2%80%94+%D0%92%D0%BE%D1%80%D0%BA%D1%88%D0%BE%D0%BF%D0%B8+%D0%B7+%D0%B1%D0%B0%D0%B4%D0%B4%D1%96.+%D0%91%D0%B0%D0%B4%D0%B4%D1%96+%D0%9C%D0%B0%D1%80%D1%96%D1%8F%2C+%D1%89%D0%BE+%D0%B1%D1%83%D0%BB%D0%B0+%D0%BD%D0%B0+%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%96+%D0%B2+UPEC+%28%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%96%D1%8F%29%2C+%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B2%D1%96%D1%81%D1%82%D1%8C+%D0%BF%D1%80%D0%BE+HR-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82+%D0%B7+%D0%BA%D1%83%D1%80%D1%81%D1%83+Cl%C3%A9ment+Lemainque%2C+%D0%B7%D1%96+%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B8+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D1%96%D1%97+%D1%82%D0%B0+%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D0%B0%2F%D0%BA%D0%B8.&location=%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD"
-    },
-    {
-      "id": "9619fba4-9c4e-4dc6-bb07-1c5248b5751f",
-      "title": "KMA Winter School",
-      "kind": "registration_deadline",
-      "starts": "2026-12-21T21:59:00+00:00",
-      "ends": null,
-      "club": "Вступ НаУКМА",
-      "location": "НаУКМА",
-      "description": "3-денна зимова школа для абітурієнтів (7-9 січня), напрямки: Медицина, Політика-Суспільство-Дипломатія. Вартість 2950 грн. Відбір-співбесіда до 25 грудня.",
-      "url": "https://www.instagram.com/p/Dgc83DuIZrd/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+KMA+Winter+School&dates=20261221%2F20261222&details=3-%D0%B4%D0%B5%D0%BD%D0%BD%D0%B0+%D0%B7%D0%B8%D0%BC%D0%BE%D0%B2%D0%B0+%D1%88%D0%BA%D0%BE%D0%BB%D0%B0+%D0%B4%D0%BB%D1%8F+%D0%B0%D0%B1%D1%96%D1%82%D1%83%D1%80%D1%96%D1%94%D0%BD%D1%82%D1%96%D0%B2+%287-9+%D1%81%D1%96%D1%87%D0%BD%D1%8F%29%2C+%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D0%BA%D0%B8%3A+%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0%2C+%D0%9F%D0%BE%D0%BB%D1%96%D1%82%D0%B8%D0%BA%D0%B0-%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE-%D0%94%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D1%96%D1%8F.+%D0%92%D0%B0%D1%80%D1%82%D1%96%D1%81%D1%82%D1%8C+2950+%D0%B3%D1%80%D0%BD.+%D0%92%D1%96%D0%B4%D0%B1%D1%96%D1%80-%D1%81%D0%BF%D1%96%D0%B2%D0%B1%D0%B5%D1%81%D1%96%D0%B4%D0%B0+%D0%B4%D0%BE+25+%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F.&location=%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90"
-    },
-    {
-      "id": "f33ccc21-c49d-4c27-ab65-227497c4e7f7",
-      "title": "KMA Winter School",
-      "kind": "registration_deadline",
-      "starts": "2026-12-21T21:59:00+00:00",
-      "ends": null,
-      "club": "Києво-Могилянська Академія",
-      "location": "НаУКМА",
-      "description": "Тривала програма KMA Winter School, що відбудеться 7–9 січня 2027 року. Реєстрація за анкетою у шапці профілю до 21 грудня. Кількість місць обмежена.",
-      "url": "https://www.instagram.com/p/Dg-QiUHohQK/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+KMA+Winter+School&dates=20261221%2F20261222&details=%D0%A2%D1%80%D0%B8%D0%B2%D0%B0%D0%BB%D0%B0+%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0+KMA+Winter+School%2C+%D1%89%D0%BE+%D0%B2%D1%96%D0%B4%D0%B1%D1%83%D0%B4%D0%B5%D1%82%D1%8C%D1%81%D1%8F+7%E2%80%939+%D1%81%D1%96%D1%87%D0%BD%D1%8F+2027+%D1%80%D0%BE%D0%BA%D1%83.+%D0%A0%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F+%D0%B7%D0%B0+%D0%B0%D0%BD%D0%BA%D0%B5%D1%82%D0%BE%D1%8E+%D1%83+%D1%88%D0%B0%D0%BF%D1%86%D1%96+%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E+%D0%B4%D0%BE+21+%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F.+%D0%9A%D1%96%D0%BB%D1%8C%D0%BA%D1%96%D1%81%D1%82%D1%8C+%D0%BC%D1%96%D1%81%D1%86%D1%8C+%D0%BE%D0%B1%D0%BC%D0%B5%D0%B6%D0%B5%D0%BD%D0%B0.&location=%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90"
-    },
-    {
-      "id": "11aa57dc-221e-4d59-a89a-b46c81444c40",
-      "title": "KMA Winter School - реєстрація",
-      "kind": "registration_deadline",
-      "starts": "2026-12-21T21:59:59+00:00",
-      "ends": null,
-      "club": "Києво-Могилянська Академія",
-      "location": "НаУКМА",
-      "description": "KMA Winter School, медичний напрям. Програма відбудеться 7–9 січня 2027 року. Вартість участі: 2950 грн. Реєстрація через анкету за покликанням у шапці профілю.",
-      "url": "https://www.instagram.com/p/DhAKnt5o6Mf/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+KMA+Winter+School+-+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F&dates=20261221%2F20261222&details=KMA+Winter+School%2C+%D0%BC%D0%B5%D0%B4%D0%B8%D1%87%D0%BD%D0%B8%D0%B9+%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC.+%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0+%D0%B2%D1%96%D0%B4%D0%B1%D1%83%D0%B4%D0%B5%D1%82%D1%8C%D1%81%D1%8F+7%E2%80%939+%D1%81%D1%96%D1%87%D0%BD%D1%8F+2027+%D1%80%D0%BE%D0%BA%D1%83.+%D0%92%D0%B0%D1%80%D1%82%D1%96%D1%81%D1%82%D1%8C+%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%96%3A+2950+%D0%B3%D1%80%D0%BD.+%D0%A0%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F+%D1%87%D0%B5%D1%80%D0%B5%D0%B7+%D0%B0%D0%BD%D0%BA%D0%B5%D1%82%D1%83+%D0%B7%D0%B0+%D0%BF%D0%BE%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD%D0%BD%D1%8F%D0%BC+%D1%83+%D1%88%D0%B0%D0%BF%D1%86%D1%96+%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E.&location=%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90"
-    },
-    {
-      "id": "ae8f67cd-560d-4af6-9b29-5eb40bae9935",
-      "title": "KMA Winter School 2027 — медичний трек",
-      "kind": "registration_deadline",
-      "starts": "2026-12-21T21:59:59+00:00",
-      "ends": null,
-      "club": "Медична школа НаУКМА",
-      "location": "Київ, Києво-Могилянська академія",
-      "description": "Триденна освітня програма для учнів 10-11 класів, медичний трек, 7-9 січня 2027 року. Два дні в Києво-Могилянській академії та один день на клінічній базі мережі «Добробут». Вартість участі 2950 грн.",
-      "url": "https://www.instagram.com/p/DgzV6jWIYcp/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+KMA+Winter+School+2027+%E2%80%94+%D0%BC%D0%B5%D0%B4%D0%B8%D1%87%D0%BD%D0%B8%D0%B9+%D1%82%D1%80%D0%B5%D0%BA&dates=20261221%2F20261222&details=%D0%A2%D1%80%D0%B8%D0%B4%D0%B5%D0%BD%D0%BD%D0%B0+%D0%BE%D1%81%D0%B2%D1%96%D1%82%D0%BD%D1%8F+%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0+%D0%B4%D0%BB%D1%8F+%D1%83%D1%87%D0%BD%D1%96%D0%B2+10-11+%D0%BA%D0%BB%D0%B0%D1%81%D1%96%D0%B2%2C+%D0%BC%D0%B5%D0%B4%D0%B8%D1%87%D0%BD%D0%B8%D0%B9+%D1%82%D1%80%D0%B5%D0%BA%2C+7-9+%D1%81%D1%96%D1%87%D0%BD%D1%8F+2027+%D1%80%D0%BE%D0%BA%D1%83.+%D0%94%D0%B2%D0%B0+%D0%B4%D0%BD%D1%96+%D0%B2+%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D1%96%D0%B9+%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%97+%D1%82%D0%B0+%D0%BE%D0%B4%D0%B8%D0%BD+%D0%B4%D0%B5%D0%BD%D1%8C+%D0%BD%D0%B0+%D0%BA%D0%BB%D1%96%D0%BD%D1%96%D1%87%D0%BD%D1%96%D0%B9+%D0%B1%D0%B0%D0%B7%D1%96+%D0%BC%D0%B5%D1%80%D0%B5%D0%B6%D1%96+%C2%AB%D0%94%D0%BE%D0%B1%D1%80%D0%BE%D0%B1%D1%83%D1%82%C2%BB.+%D0%92%D0%B0%D1%80%D1%82%D1%96%D1%81%D1%82%D1%8C+%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%96+2950+%D0%B3%D1%80%D0%BD.&location=%D0%9A%D0%B8%D1%97%D0%B2%2C+%D0%9A%D0%B8%D1%94%D0%B2%D0%BE-%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0+%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%8F"
-    },
-    {
-      "id": "78526942-7ecc-41f7-94af-54a26bff822a",
-      "title": "KMA Winter School — набір заявок",
-      "kind": "registration_deadline",
-      "starts": "2026-12-21T21:59:59+00:00",
-      "ends": null,
-      "club": "Києво-Могилянська Академія",
-      "location": "Київо-Могилянська академія, Університетське містечко",
-      "description": "KMA Winter School — три дні студентського життя для учнів 10-11 класів. Два напрями: медичний або політика/суспільство/дипломатія. Дати проведення: 7–9 січня 2027 року. Вартість участі: 2950 грн.",
-      "url": "https://www.instagram.com/p/DgcE_zKCFHU/",
-      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+KMA+Winter+School+%E2%80%94+%D0%BD%D0%B0%D0%B1%D1%96%D1%80+%D0%B7%D0%B0%D1%8F%D0%B2%D0%BE%D0%BA&dates=20261221%2F20261222&details=KMA+Winter+School+%E2%80%94+%D1%82%D1%80%D0%B8+%D0%B4%D0%BD%D1%96+%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+%D0%B6%D0%B8%D1%82%D1%82%D1%8F+%D0%B4%D0%BB%D1%8F+%D1%83%D1%87%D0%BD%D1%96%D0%B2+10-11+%D0%BA%D0%BB%D0%B0%D1%81%D1%96%D0%B2.+%D0%94%D0%B2%D0%B0+%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D0%B8%3A+%D0%BC%D0%B5%D0%B4%D0%B8%D1%87%D0%BD%D0%B8%D0%B9+%D0%B0%D0%B1%D0%BE+%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B8%D0%BA%D0%B0%2F%D1%81%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%2F%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D1%96%D1%8F.+%D0%94%D0%B0%D1%82%D0%B8+%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%BD%D1%8F%3A+7%E2%80%939+%D1%81%D1%96%D1%87%D0%BD%D1%8F+2027+%D1%80%D0%BE%D0%BA%D1%83.+%D0%92%D0%B0%D1%80%D1%82%D1%96%D1%81%D1%82%D1%8C+%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%96%3A+2950+%D0%B3%D1%80%D0%BD.&location=%D0%9A%D0%B8%D1%97%D0%B2%D0%BE-%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B0+%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%8F%2C+%D0%A3%D0%BD%D1%96%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D1%81%D1%8C%D0%BA%D0%B5+%D0%BC%D1%96%D1%81%D1%82%D0%B5%D1%87%D0%BA%D0%BE"
-    },
     {
       "id": "55929de1-7b7b-480f-8aa0-0e3b4bd19171",
       "title": "War and Justice: How Will War-Caused Demand for Justice Shape Ukraine's and World's Future",
@@ -120,6 +48,18 @@
       "description": "Курси в межах модуля Жана Моне E-Jus Publicum: Європейські студії та система політик ЄС; Верховенство права в публічному управлінні; Правова апроксимація в Україні. Триватимуть січень–червень 2027 року, можливе онлайн навчання, викладання українською, безкоштовно для студентів з можливістю отримати сертифікат ECTS.",
       "url": "https://www.instagram.com/p/Dgkfxquqxm7/",
       "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D0%94%D0%B5%D0%B4%D0%BB%D0%B0%D0%B9%D0%BD+%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%97%3A+%D0%9D%D0%B0%D0%B1%D1%96%D1%80+%D0%BD%D0%B0+%D0%BA%D1%83%D1%80%D1%81%D0%B8+%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F+%D0%96%D0%B0%D0%BD%D0%B0+%D0%9C%D0%BE%D0%BD%D0%B5+E-Jus+Publicum&dates=20261225%2F20261226&details=%D0%9A%D1%83%D1%80%D1%81%D0%B8+%D0%B2+%D0%BC%D0%B5%D0%B6%D0%B0%D1%85+%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F+%D0%96%D0%B0%D0%BD%D0%B0+%D0%9C%D0%BE%D0%BD%D0%B5+E-Jus+Publicum%3A+%D0%84%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D1%8C%D0%BA%D1%96+%D1%81%D1%82%D1%83%D0%B4%D1%96%D1%97+%D1%82%D0%B0+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0+%D0%BF%D0%BE%D0%BB%D1%96%D1%82%D0%B8%D0%BA+%D0%84%D0%A1%3B+%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE+%D0%BF%D1%80%D0%B0%D0%B2%D0%B0+%D0%B2+%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D1%87%D0%BD%D0%BE%D0%BC%D1%83+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%96%D0%BD%D0%BD%D1%96%3B+%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B2%D0%B0+%D0%B0%D0%BF%D1%80%D0%BE%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%D1%86%D1%96%D1%8F+%D0%B2+%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%96.+%D0%A2%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D0%B8%D0%BC%D1%83%D1%82%D1%8C+%D1%81%D1%96%D1%87%D0%B5%D0%BD%D1%8C%E2%80%93%D1%87%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D1%8C+2027+%D1%80%D0%BE%D0%BA%D1%83%2C+%D0%BC%D0%BE%D0%B6%D0%BB%D0%B8%D0%B2%D0%B5+%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD+%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F%2C+%D0%B2%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B0%D0%BD%D0%BD%D1%8F+%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%2C+%D0%B1%D0%B5%D0%B7%D0%BA%D0%BE%D1%88%D1%82%D0%BE%D0%B2%D0%BD%D0%BE+%D0%B4%D0%BB%D1%8F+%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D1%96%D0%B2+%D0%B7+%D0%BC%D0%BE%D0%B6%D0%BB%D0%B8%D0%B2%D1%96%D1%81%D1%82%D1%8E+%D0%BE%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D1%82%D0%B8+%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D1%96%D0%BA%D0%B0%D1%82+ECTS.&location=%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD+%2F+%D0%9D%D0%B0%D0%A3%D0%9A%D0%9C%D0%90"
+    },
+    {
+      "id": "1b55ee05-5efb-43c5-a6dd-679a4afd6c5e",
+      "title": "English Movie Night: Home Alone",
+      "kind": "social",
+      "starts": "2026-12-26T15:00:00+00:00",
+      "ends": null,
+      "club": "Lumen",
+      "location": "Нижній Вал 19-Д",
+      "description": "Різдвяний вечір кіно англійською: перегляд фільму «Home Alone» в оригіналі. О 17:00 святкова вечеря, мандаринки, ігри та спілкування, о 19:00 початок фільму. Можливість залишитися на ночівлю.",
+      "url": "https://www.instagram.com/p/DhLHDfdNjH2/",
+      "calendar_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=English+Movie+Night%3A+Home+Alone&dates=20261226T150000Z%2F20261226T160000Z&details=%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9+%D0%B2%D0%B5%D1%87%D1%96%D1%80+%D0%BA%D1%96%D0%BD%D0%BE+%D0%B0%D0%BD%D0%B3%D0%BB%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D1%8E%3A+%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4+%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83+%C2%ABHome+Alone%C2%BB+%D0%B2+%D0%BE%D1%80%D0%B8%D0%B3%D1%96%D0%BD%D0%B0%D0%BB%D1%96.+%D0%9E+17%3A00+%D1%81%D0%B2%D1%8F%D1%82%D0%BA%D0%BE%D0%B2%D0%B0+%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D1%8F%2C+%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D0%B8%D0%BD%D0%BA%D0%B8%2C+%D1%96%D0%B3%D1%80%D0%B8+%D1%82%D0%B0+%D1%81%D0%BF%D1%96%D0%BB%D0%BA%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F%2C+%D0%BE+19%3A00+%D0%BF%D0%BE%D1%87%D0%B0%D1%82%D0%BE%D0%BA+%D1%84%D1%96%D0%BB%D1%8C%D0%BC%D1%83.+%D0%9C%D0%BE%D0%B6%D0%BB%D0%B8%D0%B2%D1%96%D1%81%D1%82%D1%8C+%D0%B7%D0%B0%D0%BB%D0%B8%D1%88%D0%B8%D1%82%D0%B8%D1%81%D1%8F+%D0%BD%D0%B0+%D0%BD%D0%BE%D1%87%D1%96%D0%B2%D0%BB%D1%8E.&location=%D0%9D%D0%B8%D0%B6%D0%BD%D1%96%D0%B9+%D0%92%D0%B0%D0%BB+19-%D0%94"
     },
     {
       "id": "18f7424f-c6fb-4b58-a320-6956f20156b3",
