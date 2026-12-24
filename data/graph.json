@@ -3047,6 +3047,15 @@
    "evidence": [
     "https://www.wikidata.org/wiki/Q84151"
    ]
+  },
+  {
+   "a": "alumni:5ec6b936623a",
+   "b": "alumni:a1ee24a10dc8",
+   "kind": "cohort",
+   "weight": 1.0,
+   "evidence": [
+    "2012|Факультет гуманітарних наук"
+   ]
   }
  ]
 }
