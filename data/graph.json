@@ -92,8 +92,8 @@
    "id": "wd:Q66823503",
    "name_uk": "Зоряна Скалецька",
    "roles": [
-    "alumnus",
-    "staff"
+    "staff",
+    "alumnus"
    ],
    "prominence": 0.6891997754414121
   },
@@ -423,8 +423,8 @@
    "id": "wd:Q64410361",
    "name_uk": "Олена Семеняка",
    "roles": [
-    "alumnus",
-    "staff"
+    "staff",
+    "alumnus"
    ],
    "prominence": 0.47335681252935546
   },
@@ -1658,6 +1658,14 @@
    "prominence": 0.1686130986895011
   },
   {
+   "id": "wd:Q52297582",
+   "name_uk": "Ольга Мартинюк",
+   "roles": [
+    "alumnus"
+   ],
+   "prominence": 0.1686130986895011
+  },
+  {
    "id": "wd:Q136720726",
    "name_uk": "Ольга Сквірська",
    "roles": [
@@ -1911,8 +1919,8 @@
    "id": "wd:Q92017825",
    "name_uk": "Anna Tokar",
    "roles": [
-    "alumnus",
-    "staff"
+    "staff",
+    "alumnus"
    ],
    "prominence": 0.0
   },
@@ -2199,14 +2207,6 @@
   {
    "id": "wd:Q43177805",
    "name_uk": "Олександр Стародубцев",
-   "roles": [
-    "alumnus"
-   ],
-   "prominence": 0.0
-  },
-  {
-   "id": "wd:Q52297582",
-   "name_uk": "Ольга Мартинюк",
    "roles": [
     "alumnus"
    ],

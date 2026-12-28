@@ -54,12 +54,12 @@
     "kyrylo.budanov"
    ],
    [
-    "x",
-    "Kyrylo_Budanov"
-   ],
-   [
     "telegram",
     "Kyrylo_Budanov_Official"
+   ],
+   [
+    "x",
+    "Kyrylo_Budanov"
    ],
    [
     "facebook",
@@ -90,12 +90,12 @@
   ],
   "socials": [
    [
-    "linkedin",
-    "sergii-koretskyi-02944b58"
-   ],
-   [
     "instagram",
     "sergii.koretskyi"
+   ],
+   [
+    "linkedin",
+    "sergii-koretskyi-02944b58"
    ],
    [
     "x",
@@ -185,16 +185,16 @@
     "anton.gerashchenko.7"
    ],
    [
+    "telegram",
+    "Pravda_Gerashchenko"
+   ],
+   [
     "x",
     "Gerashchenko_en"
    ],
    [
     "x",
     "Gerashchenko7"
-   ],
-   [
-    "telegram",
-    "Pravda_Gerashchenko"
    ]
   ],
   "sources": [
@@ -223,12 +223,12 @@
     "mykola.ovcharov"
    ],
    [
-    "x",
-    "mykola_ovcharov"
-   ],
-   [
     "linkedin",
     "mykola-ovcharov-88a4b7150"
+   ],
+   [
+    "x",
+    "mykola_ovcharov"
    ],
    [
     "facebook",
@@ -380,8 +380,8 @@
    "Скалецька Зоряна Степанівна"
   ],
   "roles": [
-   "alumnus",
-   "staff"
+   "staff",
+   "alumnus"
   ],
   "description": "Міністр охорони здоров'я України з 2019",
   "employers": [
@@ -699,12 +699,12 @@
   ],
   "socials": [
    [
-    "linkedin",
-    "tetyana-berezhna-6776922a"
-   ],
-   [
     "instagram",
     "tetyana__b"
+   ],
+   [
+    "linkedin",
+    "tetyana-berezhna-6776922a"
    ],
    [
     "x",
@@ -1221,11 +1221,11 @@
   "name_en": "Natalia Yakovenko",
   "aliases": [
    "Яковенко Наталя Миколаївна",
-   "Наталія Яковенко",
    "Наталя Миколаївна Яковенко",
    "Яковенко Наталія Миколаївна",
    "Яковенко Наталя",
-   "Яковенко, Наталя Миколаївна"
+   "Яковенко, Наталя Миколаївна",
+   "Наталія Яковенко"
   ],
   "roles": [
    "staff"
@@ -1425,8 +1425,8 @@
   "name_en": "Olena Semenyaka",
   "aliases": [],
   "roles": [
-   "alumnus",
-   "staff"
+   "staff",
+   "alumnus"
   ],
   "description": "",
   "employers": [
@@ -1641,12 +1641,12 @@
   "employers": [],
   "socials": [
    [
-    "linkedin",
-    "kateryna-chernohorenko"
-   ],
-   [
     "instagram",
     "kate_chernohorenko"
+   ],
+   [
+    "linkedin",
+    "kateryna-chernohorenko"
    ],
    [
     "x",
@@ -1708,9 +1708,9 @@
   "name_uk": "Неда Неждана",
   "name_en": "Neda Nez͡hdana",
   "aliases": [
-   "Мірошниченко Надія Леонідівна",
    "Неда",
-   "Неждана Неда"
+   "Неждана Неда",
+   "Мірошниченко Надія Леонідівна"
   ],
   "roles": [
    "alumnus"
@@ -2653,12 +2653,12 @@
   "employers": [],
   "socials": [
    [
-    "linkedin",
-    "anna-zamazeeva-13922010"
-   ],
-   [
     "instagram",
     "anna.zamazeeva"
+   ],
+   [
+    "linkedin",
+    "anna-zamazeeva-13922010"
    ],
    [
     "x",
@@ -3780,12 +3780,12 @@
   ],
   "socials": [
    [
-    "linkedin",
-    "alyona-mysko"
-   ],
-   [
     "instagram",
     "alyona_mysko"
+   ],
+   [
+    "linkedin",
+    "alyona-mysko"
    ],
    [
     "facebook",
@@ -4749,6 +4749,32 @@
   "prominence": 0.1686130986895011
  },
  {
+  "id": "wd:Q52297582",
+  "name_uk": "Ольга Мартинюк",
+  "name_en": "Olha Martyniuk",
+  "aliases": [
+   "Мартинюк Ольга Володимирівна",
+   "Оля Мартинюк"
+  ],
+  "roles": [
+   "alumnus"
+  ],
+  "description": "українська істориня, активістка",
+  "employers": [
+   "Q85449"
+  ],
+  "socials": [
+   [
+    "facebook",
+    "olha.martynyuk"
+   ]
+  ],
+  "sources": [
+   "https://www.wikidata.org/wiki/Q52297582"
+  ],
+  "prominence": 0.1686130986895011
+ },
+ {
   "id": "wd:Q136720726",
   "name_uk": "Ольга Сквірська",
   "name_en": "",
@@ -5375,8 +5401,8 @@
   "name_en": "Anna Tokar",
   "aliases": [],
   "roles": [
-   "alumnus",
-   "staff"
+   "staff",
+   "alumnus"
   ],
   "description": "дослідниця",
   "employers": [
@@ -6108,32 +6134,6 @@
   "socials": [],
   "sources": [
    "https://www.wikidata.org/wiki/Q43177805"
-  ],
-  "prominence": 0.0
- },
- {
-  "id": "wd:Q52297582",
-  "name_uk": "Ольга Мартинюк",
-  "name_en": "Olha Martyniuk",
-  "aliases": [
-   "Мартинюк Ольга Володимирівна",
-   "Оля Мартинюк"
-  ],
-  "roles": [
-   "alumnus"
-  ],
-  "description": "українська істориня, активістка",
-  "employers": [
-   "Q85449"
-  ],
-  "socials": [
-   [
-    "facebook",
-    "olha.martynyuk"
-   ]
-  ],
-  "sources": [
-   "https://www.wikidata.org/wiki/Q52297582"
   ],
   "prominence": 0.0
  },
